@@ -4,28 +4,53 @@ import {
   STORAGE_KEY,
   ADMIN_SESSION_KEY,
   DEFAULT_ADMIN_PASSWORD,
+  BUNDLED_DATA_PATH,
 } from '../data/defaultData'
 import { isValidAppData, normalizeImportedData } from './importNormalizer'
 
 const SESSION_DURATION_MS = 8 * 60 * 60 * 1000
 
-export function loadAppData(): AppData {
+function readStoredData(): AppData | null {
   try {
     const stored = localStorage.getItem(STORAGE_KEY)
-    if (stored) {
-      const parsed = JSON.parse(stored)
-      if (isValidAppData(parsed)) {
-        try {
-          return normalizeImportedData(parsed)
-        } catch {
-          return parsed as AppData
-        }
-      }
+    if (!stored) return null
+    const parsed = JSON.parse(stored)
+    if (!isValidAppData(parsed)) {
       localStorage.removeItem(STORAGE_KEY)
+      return null
+    }
+    try {
+      return normalizeImportedData(parsed)
+    } catch {
+      return parsed as AppData
+    }
+  } catch {
+    return null
+  }
+}
+
+export function loadAppData(): AppData {
+  return readStoredData() ?? defaultData
+}
+
+/** Ưu tiên localStorage; nếu trống thì tải JSON đóng gói trong public/data/ */
+export async function loadAppDataAsync(): Promise<AppData> {
+  const stored = readStoredData()
+  if (stored) return stored
+
+  try {
+    const url = `${import.meta.env.BASE_URL}${BUNDLED_DATA_PATH}`
+    const res = await fetch(url)
+    if (res.ok) {
+      const raw = await res.json()
+      const data = normalizeImportedData(raw)
+      saveAppData(data)
+      return data
     }
   } catch {
     // fall through
   }
+
   return defaultData
 }
 

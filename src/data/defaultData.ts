@@ -4,6 +4,7 @@ import { GAME_CONFIG } from '../constants/game'
 export const STORAGE_KEY = 'tam-ly-hoc-data'
 export const ADMIN_SESSION_KEY = 'tam-ly-hoc-admin-session'
 export const DEFAULT_ADMIN_PASSWORD = 'admin123'
+export const BUNDLED_DATA_PATH = 'data/dong-hanh-cung-tre.json'
 
 function sc(
   age: number,

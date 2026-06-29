@@ -1,0 +1,4092 @@
+{
+  "title": "Đồng Hành Cùng Trẻ",
+  "description": "Mỗi câu gắn với một độ tuổi của trẻ (5, 6, 7... đến 20). Hệ thống bốc ngẫu nhiên 1 trong 10 tình huống của tuổi đó. Mỗi lựa chọn ảnh hưởng điểm Tình cảm và Lý trí.",
+  "totalQuestions": 15,
+  "minAge": 5,
+  "maxAge": 20,
+  "scenariosPerAge": 10,
+  "initialEmotionScore": 50,
+  "initialLogicScore": 50,
+  "scenarios": [
+    {
+      "age": 5,
+      "scenarios": [
+        {
+          "id": "age5-th1",
+          "title": "Con không muốn chia sẻ đồ chơi",
+          "situation": "Bé 5 tuổi đang chơi ô tô đồ chơi và không muốn cho em nhỏ chơi cùng.",
+          "choices": [
+            {
+              "text": "Ngồi cạnh con, hỏi vì sao con không muốn chia sẻ và hướng dẫn thay phiên nhau chơi",
+              "result": "Con cảm thấy được tôn trọng và học cách hợp tác.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Lấy đồ chơi đưa cho em ngay và nói con phải nhường",
+              "result": "Con học được việc chia sẻ nhưng có thể cảm thấy bị ép buộc.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bỏ mặc để hai bé tự giải quyết",
+              "result": "Con có sự tự quyết nhưng chưa biết cách xử lý xung đột.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age5-th2",
+          "title": "Con làm đổ nước",
+          "situation": "Bé vô tình làm đổ ly nước ra bàn và đứng im vì sợ bị mắng.",
+          "choices": [
+            {
+              "text": "Nói con không sao, cùng con lau dọn và hướng dẫn lần sau cẩn thận hơn",
+              "result": "Con cảm thấy an toàn và học được trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng con hậu đậu và bắt tự dọn ngay",
+              "result": "Con nhớ phải cẩn thận nhưng có thể sợ mắc lỗi.",
+              "emotionDelta": -3,
+              "logicDelta": 2
+            },
+            {
+              "text": "Tự lau dọn vì con còn nhỏ",
+              "result": "Con được bảo vệ nhưng ít học kỹ năng tự xử lý.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age5-th3",
+          "title": "Con giành đồ chơi với bạn",
+          "situation": "Ở lớp, bé giật đồ chơi từ tay bạn vì muốn chơi trước.",
+          "choices": [
+            {
+              "text": "Hỏi con cảm xúc của mình và của bạn, sau đó hướng dẫn xin lỗi",
+              "result": "Con hiểu cảm xúc người khác và biết cách giải quyết.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt con xin lỗi ngay mà không hỏi lý do",
+              "result": "Con làm theo quy tắc nhưng chưa hiểu nguyên nhân.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói trẻ con ai cũng vậy rồi bỏ qua",
+              "result": "Con được thoải mái nhưng chưa học kiểm soát hành vi.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age5-th4",
+          "title": "Con sợ ngủ một mình",
+          "situation": "Bé nói có quái vật dưới gầm giường và không muốn ngủ riêng.",
+          "choices": [
+            {
+              "text": "Ôm con, lắng nghe nỗi sợ và cùng kiểm tra phòng",
+              "result": "Con được trấn an và dần tự tin hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con lớn rồi không được sợ",
+              "result": "Con có thể cố gắng ngủ nhưng cảm xúc bị bỏ qua.",
+              "emotionDelta": -2,
+              "logicDelta": 1
+            },
+            {
+              "text": "Cho con ngủ cùng bố mẹ mỗi tối",
+              "result": "Con thấy an toàn nhưng khó hình thành thói quen độc lập.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age5-th5",
+          "title": "Con không chịu ăn rau",
+          "situation": "Bé từ chối ăn rau trong bữa tối.",
+          "choices": [
+            {
+              "text": "Giải thích lợi ích và cho con chọn loại rau muốn ăn",
+              "result": "Con được tham gia quyết định và học lựa chọn tốt.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            },
+            {
+              "text": "Ép con ăn hết nếu không sẽ bị phạt",
+              "result": "Con có thể ăn nhưng hình thành cảm giác áp lực.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con ăn món khác luôn để khỏi khóc",
+              "result": "Con vui nhưng dễ hình thành thói quen từ chối.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            }
+          ]
+        },
+        {
+          "id": "age5-th6",
+          "title": "Con không muốn dọn đồ chơi",
+          "situation": "Sau khi chơi xong, bé bỏ đồ chơi khắp phòng và không muốn cất.",
+          "choices": [
+            {
+              "text": "Cùng con biến việc dọn đồ chơi thành trò chơi",
+              "result": "Con vui vẻ hợp tác và học trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Ra lệnh phải dọn ngay nếu không bị phạt",
+              "result": "Con làm theo nhưng thiếu sự chủ động.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Tự dọn vì con còn nhỏ",
+              "result": "Con được giúp đỡ nhưng mất cơ hội rèn luyện.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age5-th7",
+          "title": "Con thua trò chơi",
+          "situation": "Bé thua trò chơi và tức giận ném đồ chơi xuống đất.",
+          "choices": [
+            {
+              "text": "Giúp con gọi tên cảm xúc và hướng dẫn bình tĩnh lại",
+              "result": "Con học cách quản lý cảm xúc.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con khóc nhè và không được chơi nữa",
+              "result": "Con dừng hành động nhưng có thể thấy xấu hổ.",
+              "emotionDelta": -3,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con chơi lại ngay để con vui",
+              "result": "Con được an ủi nhưng chưa học cách chấp nhận thất bại.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age5-th8",
+          "title": "Con nói không thích bạn",
+          "situation": "Bé nói không muốn chơi với một bạn ở lớp.",
+          "choices": [
+            {
+              "text": "Hỏi chuyện gì xảy ra và giúp con hiểu cảm xúc",
+              "result": "Con học cách nhìn nhận vấn đề rõ hơn.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bảo con phải chơi với tất cả mọi người",
+              "result": "Con học hòa đồng nhưng cảm thấy bị ép.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đồng ý ngay rằng bạn kia xấu",
+              "result": "Con được ủng hộ nhưng dễ đánh giá người khác vội vàng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age5-th9",
+          "title": "Con làm sai bài tập",
+          "situation": "Bé làm sai bài và nói không muốn làm nữa.",
+          "choices": [
+            {
+              "text": "Động viên con thử lại và cùng tìm cách sửa",
+              "result": "Con tự tin hơn khi gặp khó khăn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Làm bài giúp con để nhanh xong",
+              "result": "Con vui nhưng ít học cách tự giải quyết.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            },
+            {
+              "text": "Nói con phải cố gắng hơn vì sai là không tốt",
+              "result": "Con hiểu cần cố gắng nhưng có thể bị áp lực.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            }
+          ]
+        },
+        {
+          "id": "age5-th10",
+          "title": "Con muốn mua đồ chơi mới",
+          "situation": "Bé thấy đồ chơi mới trong cửa hàng và khóc đòi mua.",
+          "choices": [
+            {
+              "text": "Giải thích vì sao chưa mua và cùng con chọn thời điểm phù hợp",
+              "result": "Con học chờ đợi và hiểu giới hạn.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mua ngay để con ngừng khóc",
+              "result": "Con vui nhưng khó học kiểm soát mong muốn.",
+              "emotionDelta": 2,
+              "logicDelta": -3
+            },
+            {
+              "text": "Mắng con đòi hỏi và kéo con ra khỏi cửa hàng",
+              "result": "Con biết không phải lúc nào cũng được đáp ứng nhưng dễ tổn thương.",
+              "emotionDelta": -3,
+              "logicDelta": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 6,
+      "scenarios": [
+        {
+          "id": "age6-th1",
+          "title": "Con không muốn đi học",
+          "situation": "Bé 6 tuổi nói không muốn đến trường vì sợ cô giáo và nhớ bố mẹ.",
+          "choices": [
+            {
+              "text": "Ngồi nghe con chia sẻ nỗi sợ, hỏi nguyên nhân và cùng con tìm cách đi học vui hơn",
+              "result": "Con cảm thấy được thấu hiểu và học cách đối mặt với khó khăn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải đi học vì ai cũng phải đi và không được khóc",
+              "result": "Con hiểu trách nhiệm nhưng cảm thấy cảm xúc không được quan tâm.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con nghỉ học vài hôm để con không sợ nữa",
+              "result": "Con thấy được an ủi nhưng có thể hình thành thói quen né tránh.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age6-th2",
+          "title": "Con bị bạn lấy mất đồ chơi",
+          "situation": "Ở trường, một bạn lấy đồ chơi của bé và bé tức giận muốn giành lại.",
+          "choices": [
+            {
+              "text": "Hỏi con cảm thấy thế nào và hướng dẫn con nói chuyện với bạn để giải quyết",
+              "result": "Con học cách bảo vệ bản thân và giao tiếp bình tĩnh.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bảo con giành lại ngay vì đó là đồ của con",
+              "result": "Con biết bảo vệ quyền lợi nhưng dễ dùng hành động thay vì giao tiếp.",
+              "emotionDelta": -1,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bảo con bỏ qua vì đồ chơi không quan trọng",
+              "result": "Con tránh được xung đột nhưng chưa biết cách xử lý vấn đề.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age6-th3",
+          "title": "Con nói dối vì làm vỡ đồ",
+          "situation": "Bé vô tình làm vỡ cốc và nói rằng không phải mình làm.",
+          "choices": [
+            {
+              "text": "Bình tĩnh hỏi chuyện, giúp con hiểu tầm quan trọng của sự trung thực",
+              "result": "Con cảm thấy an toàn để nói thật và học trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng con vì nói dối và yêu cầu nhận lỗi ngay",
+              "result": "Con nhớ quy tắc nhưng có thể sợ thừa nhận sai lầm.",
+              "emotionDelta": -3,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bỏ qua vì nghĩ trẻ con ai cũng mắc lỗi",
+              "result": "Con không bị áp lực nhưng chưa hiểu bài học.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age6-th4",
+          "title": "Con không muốn làm bài tập",
+          "situation": "Bé thấy bài khó và bỏ bút xuống, nói không muốn làm nữa.",
+          "choices": [
+            {
+              "text": "Động viên con chia nhỏ bài và cùng con tìm cách giải",
+              "result": "Con học kiên trì và tự tin hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt con ngồi làm cho xong dù con đang khó chịu",
+              "result": "Con hoàn thành nhiệm vụ nhưng có thể mất hứng thú học.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Làm giúp con để con được nghỉ",
+              "result": "Con vui nhưng giảm khả năng tự giải quyết vấn đề.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age6-th5",
+          "title": "Con ghen tị với em nhỏ",
+          "situation": "Bé thấy bố mẹ quan tâm em nhiều hơn và nói không thích em.",
+          "choices": [
+            {
+              "text": "Ôm con, lắng nghe cảm xúc và giải thích tình yêu dành cho cả hai",
+              "result": "Con cảm thấy được yêu thương và học cách chia sẻ tình cảm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con lớn rồi phải nhường em và không được ích kỷ",
+              "result": "Con hiểu trách nhiệm nhưng cảm thấy bị phán xét.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Chiều theo con để con không buồn",
+              "result": "Con được an ủi nhưng khó học cách cân bằng cảm xúc.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age6-th6",
+          "title": "Con sợ phát biểu trước lớp",
+          "situation": "Bé biết câu trả lời nhưng không dám giơ tay vì sợ sai.",
+          "choices": [
+            {
+              "text": "Khuyến khích con thử và nói rằng sai cũng là cách học",
+              "result": "Con tự tin hơn và biết chấp nhận thử thách.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bảo con phải mạnh dạn vì trẻ lớn rồi",
+              "result": "Con cố gắng nhưng có thể cảm thấy áp lực.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói con không cần phát biểu nếu không muốn",
+              "result": "Con thấy thoải mái nhưng ít phát triển sự tự tin.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age6-th7",
+          "title": "Con nổi giận khi thua cuộc",
+          "situation": "Bé thua trò chơi và nói không chơi nữa.",
+          "choices": [
+            {
+              "text": "Giúp con hiểu cảm xúc thất vọng và hướng dẫn thử lại",
+              "result": "Con học cách kiểm soát cảm xúc và kiên trì.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải biết thua và không được giận",
+              "result": "Con hiểu quy tắc nhưng cảm xúc bị xem nhẹ.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con thắng lại để con vui",
+              "result": "Con được an ủi nhưng chưa học cách chấp nhận thất bại.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age6-th8",
+          "title": "Con không muốn giúp việc nhà",
+          "situation": "Bé không muốn dọn bàn sau bữa ăn vì nghĩ đó là việc của người lớn.",
+          "choices": [
+            {
+              "text": "Giải thích ý nghĩa của việc giúp đỡ và cùng con làm",
+              "result": "Con học trách nhiệm và cảm thấy mình có giá trị.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Ra lệnh con phải làm vì con là thành viên trong gia đình",
+              "result": "Con hiểu nghĩa vụ nhưng dễ cảm thấy bị ép.",
+              "emotionDelta": -1,
+              "logicDelta": 2
+            },
+            {
+              "text": "Tự làm vì con còn nhỏ",
+              "result": "Con được thoải mái nhưng ít rèn kỹ năng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age6-th9",
+          "title": "Con bị điểm thấp",
+          "situation": "Bé nhận bài kiểm tra điểm thấp và buồn vì nghĩ mình không giỏi.",
+          "choices": [
+            {
+              "text": "An ủi con và cùng xem lại lỗi sai để cải thiện",
+              "result": "Con học cách nhìn thất bại như cơ hội phát triển.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải cố gắng hơn vì điểm thấp là không tốt",
+              "result": "Con có động lực nhưng dễ bị áp lực.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói không sao và bỏ qua kết quả",
+              "result": "Con bớt buồn nhưng chưa học cách cải thiện.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age6-th10",
+          "title": "Con muốn chơi điện thoại nhiều hơn",
+          "situation": "Bé muốn dùng điện thoại lâu hơn nhưng đã đến giờ dừng.",
+          "choices": [
+            {
+              "text": "Giải thích giới hạn thời gian và cùng con thống nhất quy tắc",
+              "result": "Con hiểu nguyên tắc và học cách tự kiểm soát.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            },
+            {
+              "text": "Lấy điện thoại ngay và không giải thích",
+              "result": "Con tuân theo nhưng khó hiểu lý do.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con chơi tiếp để tránh con khóc",
+              "result": "Con vui nhưng khó hình thành thói quen kiểm soát.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 7,
+      "scenarios": [
+        {
+          "id": "age7-th1",
+          "title": "Con bị bạn trêu chọc",
+          "situation": "Bé 7 tuổi bị bạn trong lớp trêu về ngoại hình và cảm thấy buồn, không muốn đến trường.",
+          "choices": [
+            {
+              "text": "Lắng nghe cảm xúc của con, hỏi chuyện xảy ra và hướng dẫn con cách phản hồi phù hợp",
+              "result": "Con cảm thấy được bảo vệ và học cách xử lý tình huống xã hội.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bảo con phải tự mạnh mẽ lên, không được để ý lời bạn",
+              "result": "Con học cách chịu đựng nhưng có thể cảm thấy không được thấu hiểu.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói sẽ gọi giáo viên hoặc phụ huynh của bạn ngay lập tức",
+              "result": "Con thấy được bảo vệ nhưng chưa học cách tự giải quyết.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age7-th2",
+          "title": "Con quên làm bài tập",
+          "situation": "Bé quên làm bài tập về nhà và lo sợ bị cô giáo phê bình.",
+          "choices": [
+            {
+              "text": "Hỏi lý do con quên, cùng con lập kế hoạch để lần sau nhớ hơn",
+              "result": "Con học trách nhiệm và cách quản lý công việc.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng con vì thiếu trách nhiệm và bắt làm ngay",
+              "result": "Con nhớ bài học nhưng có thể sợ mắc lỗi.",
+              "emotionDelta": -3,
+              "logicDelta": 2
+            },
+            {
+              "text": "Làm giúp hoặc xin cô bỏ qua cho con",
+              "result": "Con bớt lo nhưng ít học cách chịu trách nhiệm.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age7-th3",
+          "title": "Con không muốn học môn khó",
+          "situation": "Bé thấy môn Toán khó và nói rằng mình không thích học nữa.",
+          "choices": [
+            {
+              "text": "Động viên con chia nhỏ bài học và cùng con tìm cách vượt qua",
+              "result": "Con phát triển sự kiên trì và tự tin.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải học vì đó là nhiệm vụ, không được than phiền",
+              "result": "Con hiểu trách nhiệm nhưng dễ mất động lực.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho phép con bỏ qua môn này vì con không thích",
+              "result": "Con thấy thoải mái nhưng dễ tránh né khó khăn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age7-th4",
+          "title": "Con tranh cãi với anh chị em",
+          "situation": "Bé và anh/chị/em tranh nhau quyền sử dụng một món đồ chơi.",
+          "choices": [
+            {
+              "text": "Giúp các con nói ra mong muốn và tìm cách chia sẻ công bằng",
+              "result": "Con học cách thương lượng và quan tâm người khác.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Yêu cầu bé nhường ngay vì bé nhỏ hơn",
+              "result": "Con học nghe lời nhưng có thể thấy không công bằng.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Để hai bé tự tranh giành đến khi tự giải quyết",
+              "result": "Con có cơ hội tự xử lý nhưng thiếu hướng dẫn.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age7-th5",
+          "title": "Con sợ mắc lỗi",
+          "situation": "Bé không muốn thử hoạt động mới vì sợ làm sai.",
+          "choices": [
+            {
+              "text": "Nói rằng sai lầm là bình thường và khuyến khích con thử",
+              "result": "Con tự tin hơn và dám khám phá điều mới.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải cố gắng vì trẻ lớn không được sợ",
+              "result": "Con có thể cố gắng nhưng cảm thấy áp lực.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Làm thay để con không bị thất bại",
+              "result": "Con vui nhưng mất cơ hội học hỏi.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age7-th6",
+          "title": "Con muốn mua đồ đắt tiền",
+          "situation": "Bé thấy bạn có món đồ mới và muốn bố mẹ mua giống vậy.",
+          "choices": [
+            {
+              "text": "Giải thích về giá trị tiền bạc và cùng con cân nhắc nhu cầu",
+              "result": "Con học cách suy nghĩ trước khi muốn mua.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            },
+            {
+              "text": "Từ chối ngay và nói con đòi hỏi quá nhiều",
+              "result": "Con hiểu giới hạn nhưng dễ cảm thấy bị từ chối.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Mua ngay để con không cảm thấy thua kém bạn",
+              "result": "Con vui nhưng khó học về giá trị và sự chờ đợi.",
+              "emotionDelta": 2,
+              "logicDelta": -3
+            }
+          ]
+        },
+        {
+          "id": "age7-th7",
+          "title": "Con làm mất đồ dùng học tập",
+          "situation": "Bé làm mất hộp bút và nói không biết phải làm sao.",
+          "choices": [
+            {
+              "text": "Giúp con tìm lại và hướng dẫn cách bảo quản đồ dùng lần sau",
+              "result": "Con học trách nhiệm mà vẫn cảm thấy được hỗ trợ.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng con vì không biết giữ đồ",
+              "result": "Con nhớ lỗi nhưng có thể cảm thấy tự ti.",
+              "emotionDelta": -3,
+              "logicDelta": 2
+            },
+            {
+              "text": "Mua đồ mới ngay cho con",
+              "result": "Con được giải quyết vấn đề nhưng ít học kinh nghiệm.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age7-th8",
+          "title": "Con không muốn xin lỗi",
+          "situation": "Bé làm bạn buồn nhưng nhất quyết không chịu nói lời xin lỗi.",
+          "choices": [
+            {
+              "text": "Hỏi con cảm nhận của bạn và giúp con hiểu ý nghĩa của lời xin lỗi",
+              "result": "Con phát triển sự đồng cảm và trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt con xin lỗi ngay lập tức",
+              "result": "Con làm theo quy tắc nhưng chưa hiểu cảm xúc.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bỏ qua vì nghĩ trẻ con sẽ tự quên",
+              "result": "Con tránh áp lực nhưng chưa học cách sửa sai.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age7-th9",
+          "title": "Con muốn bỏ cuộc khi chơi thể thao",
+          "situation": "Bé thua nhiều lần khi chơi thể thao và muốn dừng lại.",
+          "choices": [
+            {
+              "text": "Động viên con luyện tập thêm và ghi nhận sự cố gắng",
+              "result": "Con học tinh thần cố gắng và vượt qua thất bại.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con yếu nên mới thua và cần cố hơn",
+              "result": "Con có thể cố gắng nhưng bị tổn thương.",
+              "emotionDelta": -3,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con dừng chơi luôn để con khỏi buồn",
+              "result": "Con thoải mái nhưng dễ hình thành thói quen bỏ cuộc.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age7-th10",
+          "title": "Con tò mò về một điều mới",
+          "situation": "Bé hỏi nhiều câu hỏi về một chủ đề mà người lớn thấy khó giải thích.",
+          "choices": [
+            {
+              "text": "Khuyến khích con đặt câu hỏi và cùng con tìm hiểu câu trả lời",
+              "result": "Con phát triển tư duy khám phá và cảm thấy được tôn trọng.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bảo con còn nhỏ chưa cần biết những điều đó",
+              "result": "Con nghe lời nhưng giảm sự tò mò học hỏi.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Trả lời nhanh cho xong để con không hỏi nữa",
+              "result": "Con có câu trả lời nhưng ít phát triển khả năng suy nghĩ.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 8,
+      "scenarios": [
+        {
+          "id": "age8-th1",
+          "title": "Con sợ thuyết trình trước lớp",
+          "situation": "Bé 8 tuổi được gọi lên trình bày bài nhưng run và nói không làm được.",
+          "choices": [
+            {
+              "text": "Ôm con, lắng nghe nỗi sợ và luyện tập cùng con ở nhà trước",
+              "result": "Con cảm thấy được thấu hiểu và tự tin hơn khi thử lại.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải mạnh mẽ, không được nhút nhát trước lớp",
+              "result": "Con cố gắng nhưng áp lực khiến con căng thẳng hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Xin cô cho con ngồi xuống, không bắt con lên bảng",
+              "result": "Con được giải thoát nhưng khó vượt qua nỗi sợ.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age8-th2",
+          "title": "Con so sánh mình với bạn",
+          "situation": "Bé nói bạn học giỏi hơn và tự ti rằng mình kém cỏi.",
+          "choices": [
+            {
+              "text": "Ghi nhận cảm xúc con và nhắc những điểm mạnh riêng của con",
+              "result": "Con học cách tự trọng và không chỉ nhìn vào người khác.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Khuyên con phải học hành chăm hơn để bắt kịp bạn",
+              "result": "Con có động lực nhưng dễ cảm thấy không đủ tốt.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói không nên so sánh, rồi chuyển sang việc khác",
+              "result": "Con bớt buồn nhưng chưa biết cách xử lý tự ti.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age8-th3",
+          "title": "Con nói dối về điểm số",
+          "situation": "Bé sửa điểm trên phiếu và nói với bố mẹ rằng cô ghi nhầm.",
+          "choices": [
+            {
+              "text": "Bình tĩnh hỏi con lý do và giải thích tầm quan trọng của sự trung thực",
+              "result": "Con thấy an toàn để thừa nhận và học trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng nặng vì nói dối và phạt con tước quyền xem TV",
+              "result": "Con sợ nói thật lần sau dù biết nói dối là sai.",
+              "emotionDelta": -3,
+              "logicDelta": 2
+            },
+            {
+              "text": "Tin con lần này để tránh con buồn",
+              "result": "Con được yên tâm nhưng dễ lặp lại hành vi.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age8-th4",
+          "title": "Con không muốn tham gia hoạt động nhóm",
+          "situation": "Cô giáo chia nhóm làm bài và bé muốn làm một mình vì sợ bạn không nghe ý mình.",
+          "choices": [
+            {
+              "text": "Hỏi con lo điều gì và gợi ý cách chia sẻ ý tưởng với nhóm",
+              "result": "Con học kỹ năng hợp tác và cảm thấy được lắng nghe.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con bắt buộc phải làm việc nhóm theo quy định lớp",
+              "result": "Con tham gia nhưng có thể im lặng hoặc bực bội.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Xin cô cho con làm riêng vì con thích thế",
+              "result": "Con thoải mái hơn nhưng bỏ lỡ cơ hội học làm việc chung.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age8-th5",
+          "title": "Con tức giận khi bị phê bình",
+          "situation": "Bé vẽ tranh bị cô nhận xét chưa đẹp và ném bút vì tức giận.",
+          "choices": [
+            {
+              "text": "Giúp con gọi tên cảm giác tức giận và hướng dẫn bình tĩnh lại",
+              "result": "Con học quản lý cảm xúc và tiếp tục cố gắng.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con không được cáu, phải nghe lời cô",
+              "result": "Con nín lặng nhưng cảm xúc bị dồn nén.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Khen tranh đẹp để con đỡ buồn",
+              "result": "Con vui tức thì nhưng chưa học đón nhận góp ý.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age8-th6",
+          "title": "Con xin tiền mua đồ chơi đắt",
+          "situation": "Bé thấy bạn có đồ chơi mới và đòi bố mẹ mua ngay dù chưa đến lúc.",
+          "choices": [
+            {
+              "text": "Giải thích về ngân sách gia đình và cùng con lập kế hoạch tiết kiệm",
+              "result": "Con học chờ đợi và hiểu giá trị tiền bạc.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            },
+            {
+              "text": "Từ chối dứt khoát vì con đòi hỏi quá nhiều",
+              "result": "Con hiểu giới hạn nhưng dễ cảm thấy bị từ chối.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Mua ngay để con không thấy thiệt thòi so với bạn",
+              "result": "Con vui nhưng khó kiểm soát ham muốn.",
+              "emotionDelta": 3,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age8-th7",
+          "title": "Con bị bạn lấy đồ không xin phép",
+          "situation": "Bé phát hiện bạn lấy đồ dùng học tập của mình và muốn đánh bạn.",
+          "choices": [
+            {
+              "text": "Khuyên con bình tĩnh, nói rõ cảm xúc và yêu cầu trả đồ",
+              "result": "Con học giải quyết xung đột bằng lời nói.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bảo con phải giành lại ngay, không được để bạn lấy",
+              "result": "Con bảo vệ quyền lợi nhưng dễ leo thang xung đột.",
+              "emotionDelta": -1,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bảo con bỏ qua vì đồ nhỏ, không đáng để cãi",
+              "result": "Con tránh cãi vã nhưng cảm thấy không được bảo vệ.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age8-th8",
+          "title": "Con chê mình xấu",
+          "situation": "Bé soi gương và nói mình xấu, không muốn đi học vì ngại bạn nhìn.",
+          "choices": [
+            {
+              "text": "Lắng nghe, không phán xét và nhấn mạnh giá trị con người con",
+              "result": "Con cảm thấy được yêu thương không điều kiện.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con đừng nghĩ tiêu cực, ngoại hình không quan trọng",
+              "result": "Con nghe lời nhưng cảm xúc có thể chưa được thấu hiểu.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Hứa mua quần áo mới để con tự tin hơn",
+              "result": "Con vui tạm thời nhưng chưa xử lý gốc vấn đề tự ti.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age8-th9",
+          "title": "Con muốn bỏ một hoạt động ngoại khóa",
+          "situation": "Bé học piano được hai tháng và muốn bỏ vì thấy khó và chán.",
+          "choices": [
+            {
+              "text": "Hỏi con thích và không thích điều gì, thỏa thuận thử thêm một thời gian",
+              "result": "Con cảm thấy được tôn trọng quyết định và có trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con đã hứa học thì phải học hết, không được bỏ cuộc",
+              "result": "Con tiếp tục nhưng có thể mất hứng thú lâu dài.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con bỏ ngay để con không phải chịu áp lực",
+              "result": "Con nhẹ nhõm nhưng dễ quen tránh cam kết.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age8-th10",
+          "title": "Con không muốn chia sẻ chuyện ở trường",
+          "situation": "Bé về nhà im lặng, khi hỏi chỉ nói \"không có gì\" dù có vẻ buồn.",
+          "choices": [
+            {
+              "text": "Ở bên con, không ép hỏi và để con biết sẽ kể khi sẵn sàng",
+              "result": "Con dần tin tưởng và có thể chia sẻ sau.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Yêu cầu con phải kể ngay, không được giấu bố mẹ",
+              "result": "Con có thể kể qua loa hoặc càng im lặng hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Không hỏi thêm vì nghĩ con cần không gian riêng",
+              "result": "Con không bị áp lực nhưng có thể cảm thấy bị bỏ rơi.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 9,
+      "scenarios": [
+        {
+          "id": "age9-th1",
+          "title": "Con sợ không được chọn vào đội",
+          "situation": "Bé 9 tuổi lo lắng không được chọn vào đội bóng rổ của lớp vì nghĩ mình chơi kém.",
+          "choices": [
+            {
+              "text": "Động viên con cố gắng hết mình và ghi nhận sự tiến bộ dù nhỏ",
+              "result": "Con học coi trọng quá trình hơn kết quả.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải luyện tập nhiều hơn nếu muốn được chọn",
+              "result": "Con có động lực nhưng dễ tự trách khi thất bại.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Hứa mua đồ thể thao mới để con tự tin hơn",
+              "result": "Con vui nhưng chưa giải quyết lo sợ bị loại.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age9-th2",
+          "title": "Con bị bạn lời dối",
+          "situation": "Bé phát hiện bạn thân nói dối về chuyện quan trọng và cảm thấy bị phản bội.",
+          "choices": [
+            {
+              "text": "Giúp con bày tỏ cảm xúc tổn thương và hướng dẫn nói chuyện thẳng với bạn",
+              "result": "Con học xử lý mối quan hệ bằng giao tiếp trung thực.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Khuyên con cắt đứt làm bạn với người nói dối",
+              "result": "Con tránh bị tổn thương thêm nhưng có thể mất bạn thân.",
+              "emotionDelta": -1,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bảo con bỏ qua vì ai cũng có lúc sai",
+              "result": "Con không căng thẳng nhưng chưa học đặt ranh giới.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age9-th3",
+          "title": "Con chê bài của bạn",
+          "situation": "Bé nhận xét bài vẽ của bạn là xấu trước mặt cả lớp và bạn khóc.",
+          "choices": [
+            {
+              "text": "Hướng dẫn con xin lỗi và hỏi bạn cảm thấy thế nào khi nghe lời đó",
+              "result": "Con phát triển đồng cảm và biết tác động lời nói.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng con vì thô lỗ và bắt xin lỗi ngay",
+              "result": "Con xin lỗi nhưng chưa hiểu sâu cảm xúc người khác.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói con chỉ nói thật, bạn không nên khóc",
+              "result": "Con không học cách tôn trọng cảm xúc bạn bè.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age9-th4",
+          "title": "Con muốn có điện thoại riêng",
+          "situation": "Bé thấy bạn được bố mẹ mua điện thoại và đòi bố mẹ mua ngay cho mình.",
+          "choices": [
+            {
+              "text": "Thảo luận về trách nhiệm sử dụng và thỏa thuận quy tắc trước khi mua",
+              "result": "Con hiểu đây là quyền đi kèm trách nhiệm.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            },
+            {
+              "text": "Từ chối vì con chưa đủ tuổi, không thương lượng",
+              "result": "Con hiểu giới hạn nhưng có thể thấy bất công.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Mua ngay để con không thua thiệt bạn bè",
+              "result": "Con vui nhưng chưa học kiên nhẫn và giới hạn.",
+              "emotionDelta": 3,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age9-th5",
+          "title": "Con sợ bị cô gọi tên trả bài",
+          "situation": "Bé run khi cô hỏi và cố né tránh ánh mắt cô trong giờ học.",
+          "choices": [
+            {
+              "text": "Luyện cùng con ở nhà và khuyến khích con thử trả lời dù chưa chắc đúng",
+              "result": "Con bớt sợ và dám tham gia hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải học thuộc để không bị gọi khi không biết",
+              "result": "Con chuẩn bị kỹ hơn nhưng vẫn lo sợ khi bị hỏi bất ngờ.",
+              "emotionDelta": -1,
+              "logicDelta": 2
+            },
+            {
+              "text": "Xin cô đừng gọi con trả bài vì con nhút nhát",
+              "result": "Con được bảo vệ nhưng khó phát triển tự tin.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age9-th6",
+          "title": "Con ganh tị bạn được khen",
+          "situation": "Bé thấy cô khen bạn trong lớp và nói \"Sao cô không khen con?\" với giọng gắt.",
+          "choices": [
+            {
+              "text": "Thừa nhận cảm giác ganh tị là bình thường và hỏi con muốn được ghi nhận điều gì",
+              "result": "Con học đặt tên cảm xúc và giao tiếp nhu cầu.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con không được ghen tị, phải vui cho bạn",
+              "result": "Con nén cảm xúc và có thể tự ti hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Hứa khen con nhiều hơn ở nhà để bù đắp",
+              "result": "Con được an ủi nhưng chưa xử lý ganh tị ở trường.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age9-th7",
+          "title": "Con không muốn đi tiệc sinh nhật bạn",
+          "situation": "Bé được mời sinh nhật nhưng nói không muốn đi vì ngại đông người.",
+          "choices": [
+            {
+              "text": "Hỏi con sợ điều gì và thảo luận cách tham dự một phần hoặc chuẩn bị trước",
+              "result": "Con cảm thấy được tôn trọng và có thể thử bước nhỏ.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt con phải đi vì đã hứa và không được vô lễ",
+              "result": "Con đi nhưng có thể căng thẳng suốt buổi tiệc.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con ở nhà để con thoải mái",
+              "result": "Con tránh lo âu nhưng bỏ lỡ kỹ năng xã hội.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age9-th8",
+          "title": "Con làm hỏng đồ của người khác",
+          "situation": "Bé vô tình làm vỡ mô hình đồ chơi của bạn và sợ không dám nói.",
+          "choices": [
+            {
+              "text": "Khuyến khích con thành thật xin lỗi và cùng tìm cách bù đắp",
+              "result": "Con học nhận trách nhiệm và sửa chữa sai lầm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt con gọi điện xin lỗi ngay lập tức",
+              "result": "Con làm theo nhưng có thể chỉ vì sợ bị phạt.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đề nghị mua mới thay con mà không bắt con đối mặt bạn",
+              "result": "Con tránh căng thẳng nhưng chưa luyện trung thực.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age9-th9",
+          "title": "Con chê mình học kém",
+          "situation": "Bé khóc vì làm bài kiểm tra kém hơn bạn và nói \"Con ngu quá\".",
+          "choices": [
+            {
+              "text": "Ôm con, phản đối lời tự ti và cùng phân tích bài làm để cải thiện",
+              "result": "Con học cách tự trọng và coi sai lầm là bước học.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải chịu khó hơn nếu không muốn thua bạn",
+              "result": "Con có thể cố gắng nhưng áp lực tăng.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "An ủi rằng điểm không quan trọng và không nhắc lại",
+              "result": "Con bớt buồn nhưng chưa biết cách cải thiện.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age9-th10",
+          "title": "Con muốn ở lại nhà bạn qua đêm",
+          "situation": "Bé được mời ngủ nhà bạn nhưng đến tối lại đòi bố mẹ đến đón vì sợ.",
+          "choices": [
+            {
+              "text": "Đến đón con, không trách và hỏi con cần gì để lần sau tự tin hơn",
+              "result": "Con tin bố mẹ luôn ở đó khi cần.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con đã hứa ở lại thì phải ở, không được làm xấu mặt",
+              "result": "Con ở lại nhưng có thể sợ hãi và khóc.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nhờ mẹ bạn dỗ con ngủ và không đến đón",
+              "result": "Con hoàn thành chuyến ngủ nhưng cảm giác an toàn giảm.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 10,
+      "scenarios": [
+        {
+          "id": "age10-th1",
+          "title": "Con bị bạn bỏ rơi trong nhóm",
+          "situation": "Bé 10 tuổi thấy nhóm bạn chơi riêng không rủ mình và cảm thấy cô đơn.",
+          "choices": [
+            {
+              "text": "Lắng nghe con kể và cùng con nghĩ cách làm quen hoặc tìm nhóm phù hợp",
+              "result": "Con cảm thấy được đồng hành và có hướng xử lý.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải chủ động hơn, không được ủy mị",
+              "result": "Con có thể thử nhưng cảm thấy lỗi là do mình.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Khuyên con chơi một mình cũng vui, không cần bạn",
+              "result": "Con tránh đau buồn nhưng thiếu kỹ năng kết bạn.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age10-th2",
+          "title": "Con tranh cãi về luật trò chơi",
+          "situation": "Bé và bạn cãi nhau vì mỗi người giải thích luật chơi khác nhau.",
+          "choices": [
+            {
+              "text": "Hướng dẫn con lắng nghe ý bạn và thỏa thuận luật trước khi chơi",
+              "result": "Con học thương lượng và tôn trọng quy tắc chung.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải thắng tranh luận vì con đúng",
+              "result": "Con cứng đầu hơn và dễ mất bạn.",
+              "emotionDelta": -1,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bảo con dừng chơi để khỏi cãi",
+              "result": "Con tránh xung đột nhưng chưa giải quyết gốc rắc.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age10-th3",
+          "title": "Con sợ thi đua ở trường",
+          "situation": "Bé lo sẽ thua cuộc thi kể chuyện trước trường và muốn bỏ cuộc.",
+          "choices": [
+            {
+              "text": "Nhấn mạnh trải nghiệm quan trọng hơn giải thưởng, luyện cùng con",
+              "result": "Con giảm áp lực và dám thử.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải đạt giải để không thất vọng gia đình",
+              "result": "Con căng thẳng và sợ làm hổ thẹy người lớn.",
+              "emotionDelta": -3,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con bỏ thi để khỏi lo",
+              "result": "Con nhẹ nhõm nhưng bỏ cơ hội rèn tự tin.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age10-th4",
+          "title": "Con lười làm việc nhà",
+          "situation": "Bé được giao quét nhà nhưng ngồi xem video và nói mệt.",
+          "choices": [
+            {
+              "text": "Giải thích mọi người cùng đóng góp và chia nhỏ việc cho con",
+              "result": "Con hiểu trách nhiệm gia đình và dễ hợp tác hơn.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            },
+            {
+              "text": "Trừ tiền tiêu vặt nếu con không làm ngay",
+              "result": "Con làm việc nhưng có thể vì sợ phạt.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Làm hộ con vì con còn bận học",
+              "result": "Con được nhẹ gánh nhưng thiếu kỷ luật.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age10-th5",
+          "title": "Con bắt chước bạn nói tục",
+          "situation": "Bé học theo bạn nói từ không hay và cười thích thú.",
+          "choices": [
+            {
+              "text": "Giải thích vì sao từ đó không phù hợp và gợi ý cách nói khác",
+              "result": "Con hiểu chuẩn mực mà không bị xấu hổ quá mức.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng nặng và cấm con chơi với bạn đó",
+              "result": "Con sợ nói tục nhưng có thể giấu và vẫn bắt chước.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cười theo vì nghĩ trẻ con nói cho vui",
+              "result": "Con nghĩ hành vi đó được chấp nhận.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age10-th6",
+          "title": "Con muốn đổi lớp vì ghét cô",
+          "situation": "Bé nói không thích cô giáo vì cô hay nhắc nhở và đòi đổi lớp.",
+          "choices": [
+            {
+              "text": "Hỏi cụ thể con không hài lòng điều gì và dạy con cách trò chuyện với cô",
+              "result": "Con học giải quyết xung đột thay vì trốn tránh.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Ủng hộ xin đổi lớp để con học vui hơn",
+              "result": "Con thoải mái ngắn hạn nhưng quen tránh khó khăn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            },
+            {
+              "text": "Nói con phải chịu đựng, không được kén cô",
+              "result": "Con ở lại lớp nhưng căm ghét và căng thẳng.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            }
+          ]
+        },
+        {
+          "id": "age10-th7",
+          "title": "Con soi gương và chê hình thể",
+          "situation": "Bé lo lắng mình hơi mập và không muốn mặc đồ bơi cùng lớp.",
+          "choices": [
+            {
+              "text": "Lắng nghe lo lắng và tập trung vào sức khỏe, hoạt động vui cho cơ thể",
+              "result": "Con học quan tâm cơ thể theo hướng tích cực.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải ăn kiêng để gầy lại",
+              "result": "Con lo cân nặng và dễ hình thành ám ảnh ngoại hình.",
+              "emotionDelta": -3,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con nghỉ buổi bơi để khỏi tự ti",
+              "result": "Con tránh xấu hổ nhưng không đối mặt cảm xúc.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age10-th8",
+          "title": "Con giấu điểm kém",
+          "situation": "Bé giấu phiếu điểm Toán và nói chưa có kết quả.",
+          "choices": [
+            {
+              "text": "Nhẹ nhàng hỏi và đề nghị con kể thật, cùng lập kế hoạch cải thiện",
+              "result": "Con tin tưởng và học đối diện khó khăn học tập.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Phạt con vì nói dối và thuê gia sư ngay",
+              "result": "Con sợ hậu quả hơn là hiểu nguyên nhân kém.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Không nhắc đến để con đỡ áp lực",
+              "result": "Con tạm yên nhưng vấn đề học tập kéo dài.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age10-th9",
+          "title": "Con muốn tiêu hết tiền tiêu vặt",
+          "situation": "Bé nhận tiền tuần và muốn mua hết đồ ăn vặt ngay trong một ngày.",
+          "choices": [
+            {
+              "text": "Cùng con lập ngân sách nhỏ và thảo luận ưu tiên chi tiêu",
+              "result": "Con học quản lý tiền và chờ đợi.",
+              "emotionDelta": 2,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm mua đồ ăn vặt, giữ tiền hộ con",
+              "result": "Con có tiền tiết kiệm nhưng ít tự quyết.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con tiêu thoải mái vì số tiền không nhiều",
+              "result": "Con vui nhưng chưa học kế hoạch chi tiêu.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age10-th10",
+          "title": "Con không muốn xin lỗi ông bà",
+          "situation": "Bé cãi lại ông và sau đó bướng bỉnh, từ chối xin lỗi khi bố mẹ nhắc.",
+          "choices": [
+            {
+              "text": "Tách con ra lúc bình tĩnh, giúp con hiểu cảm xúc ông bà và cách sửa sai",
+              "result": "Con học tôn trọng người lớn và sửa quan hệ.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt con quỳ xin lỗi ngay trước mặt mọi người",
+              "result": "Con xin lỗi nhưng có thể nuốt cảm xúc tức giận.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bỏ qua vì nghĩ trẻ con cãi nhau rồi qua",
+              "result": "Con không học cách chữa lành sau xung đột.",
+              "emotionDelta": 1,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 11,
+      "scenarios": [
+        {
+          "id": "age11-th1",
+          "title": "Con sợ không hòa nhập lớp mới",
+          "situation": "Bé 11 tuổi sắp vào cấp hai, lo không quen bạn và thầy cô mới.",
+          "choices": [
+            {
+              "text": "Lắng nghe nỗi lo và cùng con chuẩn bị kỹ năng làm quen, thăm trường trước",
+              "result": "Con cảm thấy được đồng hành và bớt lo.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải mạnh mẽ, không được nhút nhát",
+              "result": "Con cố gắng nhưng dễ tự trách khi khó khăn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Trấn an rằng mọi thứ sẽ ổn mà không bàn cụ thể",
+              "result": "Con tạm yên nhưng vẫn thiếu công cụ thích nghi.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age11-th2",
+          "title": "Con chơi game quá giờ",
+          "situation": "Bé chơi game đến khuya, sáng đi học mệt và bị nhắc nhiều lần.",
+          "choices": [
+            {
+              "text": "Thỏa thuận giờ chơi rõ ràng và giải thích ảnh hưởng đến sức khỏe, học tập",
+              "result": "Con hiểu giới hạn và dễ tuân thủ hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Tịch thu thiết bị và cấm chơi hoàn toàn",
+              "result": "Con tuân theo nhưng có thể lén chơi hoặc phản kháng.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con chơi thêm vì tuần này học tốt",
+              "result": "Con vui nhưng khó tự kiểm soát thời gian.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age11-th3",
+          "title": "Con không muốn học thêm",
+          "situation": "Bé phàn nàn mệt vì đi học thêm Toán và muốn bỏ.",
+          "choices": [
+            {
+              "text": "Hỏi con mệt ở điểm nào và cùng điều chỉnh lịch học hợp lý",
+              "result": "Con cảm thấy được lắng nghe và có giải pháp.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải học vì tương lai, không được kén",
+              "result": "Con đi học nhưng dễ căng thẳng và ghét học.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con nghỉ học thêm để con đỡ áp lực",
+              "result": "Con nhẹ nhõm nhưng có thể thiếu nền tảng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age11-th4",
+          "title": "Con bị chọc vì đeo kính",
+          "situation": "Bé về nhà buồn vì bạn gọi là cậu bé kính cận và không muốn đi học.",
+          "choices": [
+            {
+              "text": "Thừa nhận cảm giác tổn thương và hướng dẫn cách phản hồi hoặc nhờ thầy cô hỗ trợ",
+              "result": "Con học bảo vệ bản thân và tìm người tin cậy.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bảo con phải bỏ qua, đừng để ý lời chọc",
+              "result": "Con có thể nén buồn và cô đơn hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đổi kính hoặc nghỉ học vài ngày cho con ổn",
+              "result": "Con tránh căng thẳng nhưng chưa giải quyết gốc rắc.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age11-th5",
+          "title": "Con muốn đi chơi thay vì về quê",
+          "situation": "Cuối tuần gia đình về quê nhưng con muốn ở lại chơi với bạn.",
+          "choices": [
+            {
+              "text": "Thảo luận nhu cầu của con và tìm cách cân bằng thời gian gia đình, bạn bè",
+              "result": "Con học thương lượng và tôn trọng cam kết.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Quyết định con phải đi theo gia đình, không thương lượng",
+              "result": "Con đi nhưng có thể bực bội suốt chuyến.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Để con ở nhà một mình để con vui",
+              "result": "Con thoải mái nhưng thiếu kết nối gia đình.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age11-th6",
+          "title": "Con quên làm bài tập",
+          "situation": "Bé không làm bài và nói dối cô là quên sách ở nhà.",
+          "choices": [
+            {
+              "text": "Giúp con thành thật nhận lỗi và lập cách nhớ việc học",
+              "result": "Con học trách nhiệm và sửa sai.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng nặng và phạt con vì nói dối",
+              "result": "Con sợ hậu quả hơn là hiểu vì sao quên.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Gọi điện xin cô cho con nộp bài muộn mà không để con đối mặt",
+              "result": "Con tránh căng thẳng nhưng chưa rèn thói quen.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age11-th7",
+          "title": "Con ganh tị bạn có laptop",
+          "situation": "Bé thấy bạn được mua laptop học online và đòi bố mẹ mua ngay.",
+          "choices": [
+            {
+              "text": "Giải thích kế hoạch chi tiêu gia đình và thỏa thuận mục tiêu trước khi mua",
+              "result": "Con học chờ đợi và hiểu ưu tiên.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con chưa xứng đáng vì học chưa giỏi",
+              "result": "Con có thể tự ti hoặc ganh tị sâu hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Mua ngay để con không thua thiệt bạn bè",
+              "result": "Con vui nhưng chưa học quản lý mong muốn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age11-th8",
+          "title": "Con sợ thuyết trình trước lớp",
+          "situation": "Bé được giao thuyết trình nhưng run và muốn nhờ bạn làm hộ.",
+          "choices": [
+            {
+              "text": "Luyện cùng con từng bước nhỏ và ghi nhận nỗ lực",
+              "result": "Con dần tự tin hơn khi thử.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải tự làm, không được né tránh",
+              "result": "Con có thể hoàn thành nhưng căng thẳng cao.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Xin cô cho con làm bài viết thay vì trình bày",
+              "result": "Con tránh lo âu nhưng bỏ lỡ rèn kỹ năng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age11-th9",
+          "title": "Con không thích em",
+          "situation": "Bé than phiền em nhỏ hay làm phiền và nói ghét em.",
+          "choices": [
+            {
+              "text": "Lắng nghe cảm xúc con và hướng dẫn cách chia sẻ không gian, thời gian",
+              "result": "Con học diễn đạt nhu cầu mà không tổn thương em.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng con vì không yêu thương em",
+              "result": "Con cảm thấy bị hiểu lầm và tức giận hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Chiều con bằng cách nhờ người khác trông em",
+              "result": "Con được nghỉ nhưng chưa học hòa hợp anh chị em.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age11-th10",
+          "title": "Con giấu điện thoại khi học",
+          "situation": "Bé hứa học nhưng lén dùng điện thoại và giận khi bị phát hiện.",
+          "choices": [
+            {
+              "text": "Cùng con đặt quy tắc học, nghỉ ngơi và giải thích vì sao cần tập trung",
+              "result": "Con hiểu mục đích giới hạn và dễ hợp tác.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Giám sát sát sao và phạt mỗi lần vi phạm",
+              "result": "Con có thể tuân thủ vì sợ nhưng ít tự chủ.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con dùng điện thoại thoải mái vì con đã cố gắng",
+              "result": "Con vui nhưng kỷ luật học tập yếu đi.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 12,
+      "scenarios": [
+        {
+          "id": "age12-th1",
+          "title": "Con lo ngại thay đổi cơ thể",
+          "situation": "Bé 12 tuổi hỏi nhiều về dậy thì và xấu hổ khi thay đổi ngoại hình.",
+          "choices": [
+            {
+              "text": "Trả lời cởi mở, chuẩn hóa cảm xúc và gợi ý nguồn thông tin đáng tin",
+              "result": "Con bớt xấu hổ và tin tưởng bố mẹ.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con đừng hỏi nhiều, tự hiểu dần",
+              "result": "Con có thể tìm thông tin sai hoặc lo lắng một mình.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Tránh nói chuyện vì ngại",
+              "result": "Con cảm thấy cô đơn với thay đổi cơ thể.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age12-th2",
+          "title": "Bạn bè bàn chuyện yêu đương",
+          "situation": "Bé nghe bạn kể chuyện thích ai đó và hỏi bố mẹ yêu là gì.",
+          "choices": [
+            {
+              "text": "Giải thích phù hợp lứa tuổi và khuyến khích con đặt câu hỏi",
+              "result": "Con học về cảm xúc một cách lành mạnh.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm con nghe bạn kể và cấm bàn chuyện đó",
+              "result": "Con tò mò hơn hoặc giấu bố mẹ.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói con còn nhỏ, chưa cần biết",
+              "result": "Con không được giải đáp và dễ tự suy diễn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age12-th3",
+          "title": "Con bị mắng trước mặt bạn",
+          "situation": "Bé bị bố mẹ nhắc nhở gay gắt khi bạn đến chơi và sau đó tức giận.",
+          "choices": [
+            {
+              "text": "Xin lỗi con sau, giải thích và thỏa thuận cách nhắc nhở riêng tư",
+              "result": "Con cảm thấy được tôn trọng hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải chịu vì con sai trước mặt bạn",
+              "result": "Con xấu hổ và có thể né tránh bạn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Mua quà để con quên chuyện",
+              "result": "Con vui tạm thời nhưng vấn đề chưa được xử lý.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age12-th4",
+          "title": "Con muốn tài khoản mạng xã hội",
+          "situation": "Bé xin lập tài khoản để theo bạn bè trên mạng.",
+          "choices": [
+            {
+              "text": "Thảo luận quy tắc an toàn, thời gian dùng và giám sát phù hợp",
+              "result": "Con học dùng mạng có trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm hoàn toàn đến khi đủ tuổi",
+              "result": "Con có thể lập tài khoản lén.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con dùng tài khoản của bố mẹ không giới hạn",
+              "result": "Con hòa nhập bạn bè nhưng rủi ro an toàn tăng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age12-th5",
+          "title": "Con nói dối đi chơi",
+          "situation": "Bé nói đi học nhóm nhưng thực ra đi chơi và bị phát hiện.",
+          "choices": [
+            {
+              "text": "Giữ bình tĩnh, hỏi vì sao con nói dối và đặt lại niềm tin từng bước",
+              "result": "Con học hậu quả và cách trung thực.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Phạt nặng và cấm ra ngoài một tháng",
+              "result": "Con sợ phạt hơn là hiểu nguyên nhân nói dối.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho qua vì con còn nhỏ, lần sau không làm nữa",
+              "result": "Con chưa học trách nhiệm với lời nói.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age12-th6",
+          "title": "Con so sánh với anh chị học giỏi",
+          "situation": "Bé nói mình kém hơn anh chị và bố mẹ không thương bằng.",
+          "choices": [
+            {
+              "text": "Ghi nhận cảm xúc con và nhấn mạnh giá trị riêng của con",
+              "result": "Con bớt tự ti và cảm thấy được thấy.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải học giỏi như anh chị",
+              "result": "Con áp lực tăng và dễ nản hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Hứa thưởng nếu con đạt điểm cao",
+              "result": "Con có động lực ngắn hạn nhưng học vì phần thưởng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age12-th7",
+          "title": "Con không muốn ăn cùng gia đình",
+          "situation": "Bé muốn ăn trong phòng vì ngại hoặc muốn xem video.",
+          "choices": [
+            {
+              "text": "Hỏi con cần gì và thỏa thuận bữa nào ăn chung là quan trọng",
+              "result": "Con vẫn có không gian riêng nhưng giữ kết nối.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt con phải ăn cùng mọi bữa, không thương lượng",
+              "result": "Con ăn chung nhưng có thể khó chịu.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con ăn riêng hoàn toàn",
+              "result": "Con thoải mái nhưng gắn kết gia đình giảm.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age12-th8",
+          "title": "Con bị đưa tin đồn",
+          "situation": "Bé buồn vì bị bạn đồn nói xấu trên mạng lớp chat.",
+          "choices": [
+            {
+              "text": "Lắng nghe, hướng dẫn con lưu bằng chứng và báo thầy cô hoặc phụ huynh bạn",
+              "result": "Con học xử lý bắt nạt mạng an toàn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bảo con tự xử, đừng yếu đuối",
+              "result": "Con có thể chịu đựng một mình hoặc phản ứng tiêu cực.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Khuyên con rời nhóm chat và không nói với ai",
+              "result": "Con tránh xung đột nhưng vấn đề có thể tiếp diễn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age12-th9",
+          "title": "Con cáu khi bị nhắc nhở",
+          "situation": "Bé quát lại khi bố mẹ nhắc dọn phòng và đóng cửa phòng.",
+          "choices": [
+            {
+              "text": "Chờ con bình tĩnh rồi nói về cách bày tỏ khi khó chịu",
+              "result": "Con học điều chỉnh cảm xúc và giao tiếp.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Phạt con vì thái độ và tịch thu điện thoại",
+              "result": "Con có thể im lặng nhưng tức giận tích tụ.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Không nhắc nữa để tránh cãi nhau",
+              "result": "Con được yên nhưng thói quen chưa cải thiện.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age12-th10",
+          "title": "Con muốn tự tiêu tiền mừng tuổi",
+          "situation": "Bé nhận tiền mừng và muốn mua đồ mà bố mẹ cho là không cần thiết.",
+          "choices": [
+            {
+              "text": "Thảo luận nhu cầu, giá trị đồ vật và quyết định có kế hoạch",
+              "result": "Con học tự chủ có giới hạn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Giữ tiền hộ con vì con chưa biết tiêu",
+              "result": "Con an toàn về tài chính nhưng thiếu quyền quyết.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con mua thoải mái vì là tiền của con",
+              "result": "Con vui nhưng chưa học cân nhắc chi tiêu.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 13,
+      "scenarios": [
+        {
+          "id": "age13-th1",
+          "title": "Con lo áp lực thi vào 10",
+          "situation": "Bé 13 tuổi căng thẳng vì lo không đỗ trường mong muốn.",
+          "choices": [
+            {
+              "text": "Nhấn mạnh nỗ lực và sức khỏe, cùng con lập kế hoạch học cân bằng",
+              "result": "Con giảm lo âu và có hướng rõ ràng.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nhắc con phải đỗ bằng mọi giá",
+              "result": "Con áp lực cao và dễ kiệt sức.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói thi không quan trọng để con đỡ lo",
+              "result": "Con nhẹ tạm thời nhưng thiếu chuẩn bị.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age13-th2",
+          "title": "Bạn rủ bỏ học đi chơi",
+          "situation": "Bé được bạn rủ trốn tiết và phân vân vì sợ mất bạn.",
+          "choices": [
+            {
+              "text": "Thảo luận hậu quả và cách từ chối mà vẫn giữ bạn",
+              "result": "Con học đặt ranh giới.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm con chơi với bạn đó",
+              "result": "Con tuân theo nhưng có thể giấu và xa cách bố mẹ.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói một lần thôi cũng không sao",
+              "result": "Con hòa đồng nhưng dễ tái phạm và rủi ro kỷ luật.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age13-th3",
+          "title": "Con cảm thấy bố mẹ không hiểu",
+          "situation": "Bé nói bố mẹ chỉ quan tâm điểm số và không lắng nghe cảm xúc.",
+          "choices": [
+            {
+              "text": "Thừa nhận và dành thời gian lắng nghe không phán xét",
+              "result": "Con mở lòng hơn với bố mẹ.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con đang ấm ức vô lý, bố mẹ lo vì con",
+              "result": "Con cảm thấy bị phủ nhận và im lặng.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Mua sắm hoặc cho đi chơi để con vui lên",
+              "result": "Con vui nhưng nhu cầu được hiểu chưa đáp ứng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age13-th4",
+          "title": "Con xem nội dung bạo lực trên mạng",
+          "situation": "Bé xem video đánh nhau và cười theo, bố mẹ lo ngại.",
+          "choices": [
+            {
+              "text": "Hỏi con cảm thấy thế nào và giải thích tác hại bắt chước bạo lực",
+              "result": "Con hiểu lựa chọn nội dung có ý thức.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Chặn internet và tịch thu thiết bị",
+              "result": "Con tuân theo nhưng có thể xem lén.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bỏ qua vì trẻ ai cũng xem",
+              "result": "Con tiếp tục tiếp xúc nội dung không phù hợp.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age13-th5",
+          "title": "Con thích bạn khác giới",
+          "situation": "Bé thích một bạn và lo lắng bị chê cười nếu nói với bố mẹ.",
+          "choices": [
+            {
+              "text": "Tạo không gian an toàn để con chia sẻ nếu muốn, không ép",
+              "result": "Con tin tưởng và học quản lý cảm xúc.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Khuyên con tập trung học, đừng nghĩ chuyện đó",
+              "result": "Con giấu cảm xúc và xa cách bố mẹ.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Trêu con hoặc hỏi han quá mức",
+              "result": "Con xấu hổ và không muốn chia sẻ nữa.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age13-th6",
+          "title": "Con cãi nhau gay gắt",
+          "situation": "Bé nói lớn tiếng, đập cửa khi bị nhắc về điện thoại.",
+          "choices": [
+            {
+              "text": "Đặt quy tắc nghỉ khi căng thẳng và nói chuyện lại khi bình tĩnh",
+              "result": "Con học điều hòa cảm xúc.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Phạt ngay và tước quyền lợi để dập tắt hành vi",
+              "result": "Con im lặng nhưng tức giận có thể bùng lại.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nhường con để khỏi leo thang",
+              "result": "Con được thoả mãn nhưng ranh giới mờ nhạt.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age13-th7",
+          "title": "Con muốn đổi trường",
+          "situation": "Bé không hợp môi trường lớp và đòi chuyển trường.",
+          "choices": [
+            {
+              "text": "Tìm hiểu nguyên nhân cụ thể và cùng con đánh giá giải pháp",
+              "result": "Con thấy được hỗ trợ thay vì bị bỏ rơi.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Từ chối vì học phí và ổn định quan trọng hơn",
+              "result": "Con ở lại nhưng có thể càng bất mãn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Hứa đổi trường sau này để con tạm yên",
+              "result": "Con hoãn xung đột nhưng vấn đề chưa giải quyết.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age13-th8",
+          "title": "Con bị bắt nạt trên mạng",
+          "situation": "Bé bị đăng ảnh chế và nhận tin nhắn miệt thị.",
+          "choices": [
+            {
+              "text": "Ở bên con, báo nhà trường và hướng dẫn chặn, lưu chứng cứ",
+              "result": "Con cảm thấy được bảo vệ và có hướng xử lý.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bảo con tự đối đáp hoặc im lặng cho qua",
+              "result": "Con có thể tổn thương sâu hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Rút điện thoại của con để khỏi bị bắt nạt",
+              "result": "Con an toàn tạm thời nhưng cảm giác bị trừng phạt.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age13-th9",
+          "title": "Bạn rủ thử hút thuốc",
+          "situation": "Bé kể bạn rủ thử và con từ chối nhưng lo bị cô lập.",
+          "choices": [
+            {
+              "text": "Khen con từ chối và luyện cách nói không với bạn bè",
+              "result": "Con tự tin giữ ranh giới.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm con chơi với nhóm bạn đó ngay",
+              "result": "Con an toàn hơn nhưng có thể giấu bố mẹ.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói thử một lần cũng không chết",
+              "result": "Con dễ đánh giá thấp rủi ro sức khỏe.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age13-th10",
+          "title": "Con chê ngoại hình mình",
+          "situation": "Bé soi gương lâu, chê mình xấu và không muốn chụp ảnh.",
+          "choices": [
+            {
+              "text": "Lắng nghe và tập trung vào sức khỏe, điểm mạnh không chỉ ngoại hình",
+              "result": "Con học tự trọng cân bằng hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con đừng ảo tưởng, ngoại hình không quan trọng",
+              "result": "Con cảm thấy bị phủ nhận cảm xúc.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Mua quần áo mới để con tự tin",
+              "result": "Con vui tạm thời nhưng chưa xử lý tự ti sâu.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 14,
+      "scenarios": [
+        {
+          "id": "age14-th1",
+          "title": "Con chọn ban học và CLB",
+          "situation": "Bé 14 tuổi muốn chọn ban Văn trong khi bố mẹ mong con theo ban Tự nhiên.",
+          "choices": [
+            {
+              "text": "Thảo luận sở thích, năng lực và hướng phát triển của con",
+              "result": "Con cảm thấy được tôn trọng lựa chọn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Quyết định thay con vì bố mẹ biết đường đi đúng",
+              "result": "Con theo nhưng có thể thiếu động lực.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Để con chọn nhưng liên tục thể hiện thất vọng",
+              "result": "Con chọn được nhưng cảm giác tội lỗi.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age14-th2",
+          "title": "Con tiêu hết tiền tiết kiệm",
+          "situation": "Bé dùng hết tiền để mua đồ online và ân hận.",
+          "choices": [
+            {
+              "text": "Cùng con rà soát chi tiêu và lập kế hoạch tiết kiệm lại",
+              "result": "Con học từ sai lầm tài chính.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Trừ tiền tiêu vặt nhiều tháng để bù",
+              "result": "Con trả nợ nhưng có thể chỉ vì sợ phạt.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bố mẹ bù tiền để con khỏi buồn",
+              "result": "Con được cứu nhưng chưa học trách nhiệm.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age14-th3",
+          "title": "Con muốn ở phòng cả ngày",
+          "situation": "Bé đóng cửa phòng, ít ra ngoài và từ chối ăn cùng.",
+          "choices": [
+            {
+              "text": "Hỏi con đang cần gì và thỏa thuận thời gian online, offline",
+              "result": "Con được tôn trọng không gian và vẫn kết nối.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cưỡng chế mở cửa và kéo con ra ngoài",
+              "result": "Con có thể phản kháng mạnh hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Để con ở yên hoàn toàn",
+              "result": "Con nghỉ ngơi nhưng dễ cô lập.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age14-th4",
+          "title": "Con không muốn gặp họ hàng",
+          "situation": "Bé từ chối đi họp mặt gia đình vì ngại hoặc khác sở thích.",
+          "choices": [
+            {
+              "text": "Thảo luận vai trò gia đình và tìm thời gian ngắn con có thể tham gia",
+              "result": "Con học cân bằng nghĩa vụ và nhu cầu.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt con phải đi, không được vô lễ",
+              "result": "Con đi nhưng căng thẳng và khó chịu.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con ở nhà để khỏi tranh cãi",
+              "result": "Con thoải mái nhưng thiếu kết nối họ hàng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age14-th5",
+          "title": "Bạn thân chuyển trường",
+          "situation": "Bé buồn sâu vì bạn thân chuyển đi và không muốn đi học.",
+          "choices": [
+            {
+              "text": "Thừa nhận mất mát và khuyến khích giữ liên lạc, mở rộng bạn mới",
+              "result": "Con được an ủi và có hướng thích nghi.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải quen ngay, đừng yếu đuối",
+              "result": "Con nén buồn và cô đơn hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho nghỉ học vài ngày để con ổn định",
+              "result": "Con được nghỉ nhưng tránh đối mặt cảm xúc.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age14-th6",
+          "title": "Con nói bố mẹ lạc hậu",
+          "situation": "Bé nói bố mẹ không hiểu trend và xấu hổ khi đi cùng.",
+          "choices": [
+            {
+              "text": "Lắng nghe mà không phản ứng gắt, thể hiện sẵn sàng tìm hiểu",
+              "result": "Con ít xấu hổ hơn và tôn trọng bố mẹ dần tăng.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng con vô lễ và thiếu hiếu thảo",
+              "result": "Con phòng thủ và xa cách hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Hứa không xuất hiện trước bạn bè con",
+              "result": "Con hết xấu hổ nhưng kết nối gia đình giảm.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age14-th7",
+          "title": "Con copy bài kiểm tra",
+          "situation": "Bé chép bài bạn và bị cô phát hiện.",
+          "choices": [
+            {
+              "text": "Giúp con nhận lỗi, hiểu hậu quả và lập cách học trung thực",
+              "result": "Con học liêm chính từ sai lầm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Phạt nặng và so sánh với con nhà người ta",
+              "result": "Con sợ hậu quả hơn là hiểu giá trị trung thực.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Xin cô giảm nhẹ hình phạt mà không để con tự đối mặt",
+              "result": "Con tránh khó khăn nhưng chưa rút kinh nghiệm.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age14-th8",
+          "title": "Con stress vì quá nhiều bài tập",
+          "situation": "Bé khóc vì làm bài đến khuya và sáng mệt.",
+          "choices": [
+            {
+              "text": "Cùng con ưu tiên công việc, nghỉ ngơi và trao đổi với giáo viên nếu cần",
+              "result": "Con học quản lý áp lực học tập.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải chịu khó, ai cũng vậy",
+              "result": "Con cố gắng nhưng nguy cơ kiệt sức.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Làm hộ một phần bài để con kịp ngủ",
+              "result": "Con ngủ đủ nhưng thiếu kỹ năng tự học.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age14-th9",
+          "title": "Con muốn hình xăm tạm",
+          "situation": "Bé muốn dán hình xăm tạm giống bạn và bố mẹ phản đối.",
+          "choices": [
+            {
+              "text": "Thảo luận hình ảnh cá nhân, quy tắc trường và thỏa thuận ranh giới",
+              "result": "Con hiểu tự do đi kèm trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm tuyệt đối và nói con đang hư",
+              "result": "Con có thể làm lén hoặc phản kháng.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con dán để con vui, không tranh cãi",
+              "result": "Con hài lòng nhưng chưa học cân nhắc hậu quả.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age14-th10",
+          "title": "Con né tránh nói chuyện gia đình",
+          "situation": "Bé trả lời ngắn gọn, im lặng khi bố mẹ hỏi về trường lớp.",
+          "choices": [
+            {
+              "text": "Dành thời gian chất lượng, hỏi cụ thể và lắng nghe không phán xét",
+              "result": "Con dần mở lòng hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Ép con phải kể, không được giấu",
+              "result": "Con càng im lặng hoặc nổi giận.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Không hỏi nữa để con khỏi khó chịu",
+              "result": "Con yên nhưng khoảng cách có thể tăng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 15,
+      "scenarios": [
+        {
+          "id": "age15-th1",
+          "title": "Con băn khoăn chọn hướng nghiệp",
+          "situation": "Bé 15 tuổi chưa rõ muốn làm gì và lo lắng về tương lai.",
+          "choices": [
+            {
+              "text": "Khám phá cùng con sở thích, điểm mạnh qua trải nghiệm nhỏ",
+              "result": "Con bớt lo và có hướng tìm hiểu.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Ép con chọn ngành theo ý bố mẹ sớm",
+              "result": "Con có mục tiêu nhưng thiếu động lực nội tại.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói còn sớm, khỏi nghĩ nhiều",
+              "result": "Con nhẹ tạm thời nhưng thiếu định hướng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age15-th2",
+          "title": "Con uống rượu bia ở tiệc",
+          "situation": "Bé tham gia tiệc và uống rượu, bố mẹ phát hiện.",
+          "choices": [
+            {
+              "text": "Giữ bình tĩnh, nói về rủi ro sức khỏe và thỏa thuận quy tắc an toàn",
+              "result": "Con hiểu hậu quả và trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Phạt nặng và cấm ra ngoài dài ngày",
+              "result": "Con sợ phạt hơn là hiểu nguy hiểm rượu bia.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho qua vì trẻ ai cũng thử",
+              "result": "Con đánh giá thấp rủi ro và dễ tái phạm.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age15-th3",
+          "title": "Con muốn đi chơi khuya",
+          "situation": "Bé xin đi chơi đêm với bạn và hứa về sớm.",
+          "choices": [
+            {
+              "text": "Thảo luận kế hoạch, liên lạc và điều kiện an toàn trước khi đồng ý",
+              "result": "Con học trách nhiệm khi được tin tưởng.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm tuyệt đối vì con chưa đủ trưởng thành",
+              "result": "Con có thể nói dối để ra ngoài.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho đi luôn để con không tủi thân",
+              "result": "Con vui nhưng thiếu giới hạn an toàn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age15-th4",
+          "title": "Con đòi quyền riêng tư tuyệt đối",
+          "situation": "Bé phản đối bố mẹ vào phòng hoặc xem điện thoại.",
+          "choices": [
+            {
+              "text": "Thỏa thuận ranh giới rõ: riêng tư được tôn trọng khi có tin cậy và an toàn",
+              "result": "Con hiểu quyền lợi đi kèm trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Khẳng định bố mẹ có quyền kiểm soát hoàn toàn",
+              "result": "Con phòng thủ và giấu giếm nhiều hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bỏ kiểm tra hoàn toàn để tránh cãi",
+              "result": "Con tự do nhưng rủi ro khó được hỗ trợ kịp.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age15-th5",
+          "title": "Con nói muốn bỏ học",
+          "situation": "Bé nản vì học kém và tuyên bố không muốn đi học nữa.",
+          "choices": [
+            {
+              "text": "Lắng nghe nguyên nhân và cùng tìm hỗ trợ học tập, tâm lý",
+              "result": "Con thấy có lối ra thay vì bế tắc.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con không được phép bỏ học, phải chịu khó",
+              "result": "Con có thể im lặng nhưng nản sâu hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Hứa cho nghỉ học một thời gian để con nguôi",
+              "result": "Con được nghỉ nhưng vấn đề gốc chưa xử lý.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age15-th6",
+          "title": "Con lo âu về tương lai",
+          "situation": "Bé thức khuya lo không đỗ đại học và sợ làm hổ thẹy gia đình.",
+          "choices": [
+            {
+              "text": "Chuẩn hóa lo âu và tập trung bước nhỏ có thể kiểm soát",
+              "result": "Con giảm áp lực và có kế hoạch.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nhắc con gia đình đã đầu tư nhiều, phải đỗ",
+              "result": "Con áp lực tăng và lo âu nặng hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Trấn an bằng cách hứa mọi thứ sẽ ổn mà không cụ thể",
+              "result": "Con tạm yên nhưng lo âu quay lại.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age15-th7",
+          "title": "Con bị bạn lợi dụng tiền",
+          "situation": "Bé cho bạn mượn tiền nhiều lần và không được trả.",
+          "choices": [
+            {
+              "text": "Giúp con đặt ranh giới và cách đòi lại một cách lịch sự",
+              "result": "Con học bảo vệ tài chính và quan hệ.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng con ngốc và cấm cho mượn tiền",
+              "result": "Con xấu hổ và ít chia sẻ với bố mẹ.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bố mẹ trả hộ để con khỏi mất bạn",
+              "result": "Con hết nợ nhưng chưa học ranh giới.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age15-th8",
+          "title": "Con chơi game đêm",
+          "situation": "Bé thức chơi game đến sáng, đi học ngủ gật.",
+          "choices": [
+            {
+              "text": "Cùng con phân tích chu kỳ ngủ và đặt giới hạn có cam kết",
+              "result": "Con hiểu ảnh hưởng sức khỏe, học tập.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Ngắt mạng và khóa máy cả tuần",
+              "result": "Con tuân theo nhưng căng thẳng và phản kháng.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con ngủ bù cuối tuần, không nhắc nhiều",
+              "result": "Con nghỉ bù nhưng thói quen xấu tiếp diễn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age15-th9",
+          "title": "Con phản đối kiểm tra điện thoại",
+          "situation": "Bé nói bố mẹ không tin con khi muốn xem tin nhắn.",
+          "choices": [
+            {
+              "text": "Giải thích lo ngại an toàn và thỏa thuận minh bạch khi có dấu hiệu rủi ro",
+              "result": "Con hiểu giám sát là vì quan tâm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Khẳng định bố mẹ có quyền đọc mọi lúc",
+              "result": "Con giấu thông tin và mất tin tưởng.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Không kiểm tra nữa để giữ hòa khí",
+              "result": "Con tự do nhưng rủi ro online khó phát hiện.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age15-th10",
+          "title": "Con từ chối đi khám tâm lý",
+          "situation": "Bé buồn bã kéo dài nhưng không muốn gặp chuyên gia.",
+          "choices": [
+            {
+              "text": "Tôn trọng tốc độ của con, giải thích lợi ích và để con chọn thời điểm",
+              "result": "Con có thể dần mở lòng.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Ép con đi khám ngay vì bố mẹ quyết định",
+              "result": "Con đến nhưng có thể không hợp tác.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bỏ qua vì nghĩ con tự qua được",
+              "result": "Con tiếp tục chịu đựng một mình.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 16,
+      "scenarios": [
+        {
+          "id": "age16-th1",
+          "title": "Áp lực thi THPT và đại học",
+          "situation": "Bé 16 tuổi ôn thi căng thẳng, sợ không đạt nguyện vọng.",
+          "choices": [
+            {
+              "text": "Nhấn mạnh sức khỏe, kế hoạch ôn tập và hỗ trợ cảm xúc",
+              "result": "Con giảm kiệt sức và có chiến lược.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nhắc con phải đỗ top, không được thất bại",
+              "result": "Con áp lực cực cao và lo âu.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói thi chỉ là một phần, khỏi ôn quá sức",
+              "result": "Con nhẹ tạm thời nhưng thiếu chuẩn bị.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age16-th2",
+          "title": "Con nói không tin bố mẹ",
+          "situation": "Bé tuyên bố bố mẹ chỉ kiểm soát và không tin con.",
+          "choices": [
+            {
+              "text": "Thừa nhận cảm giác đó và đề nghị xây lại tin cậy bằng hành động",
+              "result": "Con có thể thử mở lại.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con vô ơn, bố mẹ làm vì tốt cho con",
+              "result": "Con phòng thủ và xa cách hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nhường mọi quyết định để con hết giận",
+              "result": "Con tự do nhưng thiếu hướng dẫn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age16-th3",
+          "title": "Con muốn đi làm thêm",
+          "situation": "Bé xin làm thêm buổi tối để có tiền tiêu và trải nghiệm.",
+          "choices": [
+            {
+              "text": "Thảo luận thời gian, an toàn và ưu tiên học tập",
+              "result": "Con học cân bằng trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm vì ảnh hưởng học tập",
+              "result": "Con có thể làm lén hoặc bức xúc.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho làm thoải mái vì con cần tự lập",
+              "result": "Con có thu nhập nhưng dễ quá tải.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age16-th4",
+          "title": "Tình cảm chiếm hết thời gian",
+          "situation": "Bé dành nhiều thời gian cho người yêu, điểm số giảm.",
+          "choices": [
+            {
+              "text": "Nói về cân bằng và ranh giới lành mạnh trong quan hệ",
+              "result": "Con hiểu yêu không đồng nghĩa bỏ bê học tập.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm yêu đương và cấm gặp người đó",
+              "result": "Con có thể gặp lén và phản kháng.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bỏ qua vì tuổi này yêu là bình thường",
+              "result": "Con tiếp tục mất cân bằng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age16-th5",
+          "title": "Con muốn du học",
+          "situation": "Bé mong học ở nước ngoài nhưng bố mẹ lo chi phí và an toàn.",
+          "choices": [
+            {
+              "text": "Cùng nghiên cứu lộ trình, chi phí và kỹ năng cần có",
+              "result": "Con có kế hoạch thực tế.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Từ chối vì quá xa và tốn kém",
+              "result": "Con thất vọng và có thể từ bỏ mục tiêu.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Hứa sau này mà chưa bàn chi tiết",
+              "result": "Con tạm yên nhưng thiếu định hướng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age16-th6",
+          "title": "Con nghiện game",
+          "situation": "Bé bỏ bê học, chỉ nghĩ đến game và cáu khi bị nhắc.",
+          "choices": [
+            {
+              "text": "Tìm hiểu nhu cầu đằng sau game và đặt giới hạn có tham gia của con",
+              "result": "Con cảm thấy được hiểu và dần điều chỉnh.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cắt internet và tịch thu thiết bị dài hạn",
+              "result": "Con có thể phản ứng mạnh hoặc lén chơi.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho chơi thêm vì con đang stress",
+              "result": "Con được nương tay nhưng nghiện khó giảm.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age16-th7",
+          "title": "Con có dấu hiệu tự làm tổn thương",
+          "situation": "Bé có vết trên tay và ban đầu không muốn nói.",
+          "choices": [
+            {
+              "text": "Giữ bình tĩnh, bày tỏ quan tâm và tìm hỗ trợ chuyên môn cùng con",
+              "result": "Con cảm thấy được cứu và an toàn hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Trách con làm bố mẹ đau lòng và sợ hãi",
+              "result": "Con có thể giấu kín hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Giả vờ không thấy để khỏi làm con thêm áp lực",
+              "result": "Con tiếp tục đối mặt một mình.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age16-th8",
+          "title": "Con cân nhắc gian lận thi",
+          "situation": "Bé nghe bạn rủ dùng tài liệu lận và phân vân.",
+          "choices": [
+            {
+              "text": "Thảo luận hậu quả pháp lý, đạo đức và giá trị dài hạn",
+              "result": "Con hiểu rủi ro và chọn trung thực.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Dọa phạt nặng nếu con dám gian lận",
+              "result": "Con sợ nhưng chưa hiểu sâu vì sao sai.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Nói nhiều người làm vậy, tự con quyết",
+              "result": "Con dễ đánh giá thấp hậu quả.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age16-th9",
+          "title": "Con khám phá bản sắc",
+          "situation": "Bé thử phong cách, sở thích mới và lo bố mẹ không chấp nhận.",
+          "choices": [
+            {
+              "text": "Tôn trọng sự khám phá và trò chuyện cởi mở về giá trị gia đình",
+              "result": "Con cảm thấy được chấp nhận có điều kiện.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Phản đối mạnh và yêu cầu con quay về như cũ",
+              "result": "Con phòng thủ hoặc giấu bố mẹ.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Im lặng, không can thiệp dù lo ngại",
+              "result": "Con tự do nhưng thiếu hướng dẫn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age16-th10",
+          "title": "Con muốn sống riêng sớm",
+          "situation": "Bé đề nghị ở ký túc hoặc nhà bạn thay vì nhà.",
+          "choices": [
+            {
+              "text": "Thảo luận điều kiện trưởng thành, tài chính và an toàn",
+              "result": "Con hiểu độc lập cần chuẩn bị.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Từ chối dứt khoát vì con chưa đủ tuổi",
+              "result": "Con bức xúc và có thể bỏ đi không báo.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đồng ý ngay để con hài lòng",
+              "result": "Con được tự do nhưng thiếu kế hoạch.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 17,
+      "scenarios": [
+        {
+          "id": "age17-th1",
+          "title": "Con chọn ngành đại học",
+          "situation": "Bé 17 tuổi muốn ngành sáng tạo, bố mẹ muốn ngành ổn định.",
+          "choices": [
+            {
+              "text": "So sánh cùng con: sở thích, thị trường, kế hoạch học tập",
+              "result": "Con có quyết định sáng suốt hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Quyết định hộ con vì kinh nghiệm bố mẹ hơn",
+              "result": "Con nhập học nhưng thiếu đam mê.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Để con chọn nhưng thể hiện thất vọng liên tục",
+              "result": "Con chọn được nhưng áp lực tội lỗi.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age17-th2",
+          "title": "Con muốn nghỉ một năm (gap year)",
+          "situation": "Bé muốn dừng học một năm để tìm hướng đi.",
+          "choices": [
+            {
+              "text": "Cùng lập kế hoạch năm nghỉ có mục tiêu rõ ràng",
+              "result": "Con có thời gian định hướng có cấu trúc.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Phản đối vì sẽ tụt hậu so với bạn bè",
+              "result": "Con có thể bỏ ý định nhưng chưa giải quyết bối rối.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đồng ý mà không cần kế hoạch cụ thể",
+              "result": "Con được nghỉ nhưng dễ trôi dạt.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age17-th3",
+          "title": "Con phụ thuộc like mạng xã hội",
+          "situation": "Bé buồn khi bài đăng ít tương tác và so sánh với người khác.",
+          "choices": [
+            {
+              "text": "Thảo luận giá trị bản thân không gắn với số like",
+              "result": "Con học dùng mạng lành mạnh hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Chế giễu con quan tâm chuyện vớ vẩn",
+              "result": "Con xấu hổ và giấu cảm xúc.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Like hộ con để con vui",
+              "result": "Con vui tạm thời nhưng phụ thuộc tăng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age17-th4",
+          "title": "Con không muốn về quê dịp lễ",
+          "situation": "Bé muốn ở lại thành phố với bạn thay vì về quê.",
+          "choices": [
+            {
+              "text": "Thảo luận ý nghĩa gia đình và tìm thời gian ngắn con có thể tham gia",
+              "result": "Con học cân bằng truyền thống và nhu cầu.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt buộc về quê, không thương lượng",
+              "result": "Con về nhưng bực bội và xa cách.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con ở lại hoàn toàn",
+              "result": "Con vui với bạn nhưng thiếu kết nối họ hàng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age17-th5",
+          "title": "Con bị lừa đảo online",
+          "situation": "Bé chuyển tiền cho người lạ và ân hận.",
+          "choices": [
+            {
+              "text": "Giữ bình tĩnh, báo cáo và cùng con rút kinh nghiệm an toàn mạng",
+              "result": "Con học từ sai lầm mà không bị sỉ nhục.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Trách con ngây thơ và cấm dùng mạng",
+              "result": "Con xấu hổ và ít chia sẻ lần sau.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bố mẹ bù tiền để con quên chuyện",
+              "result": "Con hết mất mát nhưng chưa học cảnh giác.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age17-th6",
+          "title": "Con bất đồng quan điểm với gia đình",
+          "situation": "Bé tranh luận gay gắt về vấn đề xã hội với bố mẹ.",
+          "choices": [
+            {
+              "text": "Lắng nghe quan điểm con và chia sẻ góc nhìn mà không áp đặt",
+              "result": "Con học tranh luận văn minh.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Khẳng định bố mẹ đúng, con còn non",
+              "result": "Con im lặng hoặc phản kháng mạnh.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Tránh bàn để khỏi cãi nhau",
+              "result": "Con giữ quan điểm nhưng thiếu đối thoại.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age17-th7",
+          "title": "Con làm việc nhóm bị áp lực",
+          "situation": "Bé làm hết phần nhóm vì sợ điểm kém.",
+          "choices": [
+            {
+              "text": "Hướng dẫn con phân công và giao tiếp với nhóm",
+              "result": "Con học đặt ranh giới công việc.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải chịu vì không biết làm việc nhóm",
+              "result": "Con kiệt sức và oán trách.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Giúp con làm bài nhóm để kịp hạn",
+              "result": "Con nộp bài nhưng thiếu kỹ năng hợp tác.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age17-th8",
+          "title": "Con thử thuốc lá điện tử",
+          "situation": "Bé thử vape với bạn và bố mẹ phát hiện.",
+          "choices": [
+            {
+              "text": "Giải thích rủi ro sức khỏe và thỏa thuận cách từ chối bạn bè",
+              "result": "Con hiểu hậu quả và có công cụ từ chối.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Phạt nặng và cấm ra ngoài",
+              "result": "Con sợ phạt hơn là hiểu nguy hiểm.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho qua vì nhiều bạn cũng dùng",
+              "result": "Con đánh giá thấp rủi ro sức khệ.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age17-th9",
+          "title": "Con mệt mỏi tinh thần",
+          "situation": "Bé nói mệt mỏi, không muốn dậy đi học nhiều ngày.",
+          "choices": [
+            {
+              "text": "Lắng nghe, đánh giá nguyên nhân và tìm hỗ trợ phù hợp",
+              "result": "Con cảm thấy được quan tâm nghiêm túc.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con lười và phải cố gắng",
+              "result": "Con cảm thấy bị phủ nhận và cô lập.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho nghỉ học thoải mái không hỏi sâu",
+              "result": "Con nghỉ nhưng vấn đề có thể trầm trọng hơn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age17-th10",
+          "title": "Con muốn tài chính độc lập",
+          "situation": "Bé đòi quản lý hoàn toàn tiền học phí và chi tiêu.",
+          "choices": [
+            {
+              "text": "Thỏa thuận ngân sách, trách nhiệm và minh bạch",
+              "result": "Con học tự chủ có giám sát phù hợp.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Giữ toàn bộ quyền kiểm soát tài chính",
+              "result": "Con phụ thuộc hoặc giấu chi tiêu.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Giao hết tiền cho con tự xử",
+              "result": "Con tự do nhưng dễ sai sót tài chính.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 18,
+      "scenarios": [
+        {
+          "id": "age18-th1",
+          "title": "Con chuẩn bị vào đại học",
+          "situation": "Bé 18 tuổi lo xa nhà lần đầu và thiếu kỹ năng sinh hoạt.",
+          "choices": [
+            {
+              "text": "Cùng con luyện kỹ năng sống và lập kế hoạch hỗ trợ khi cần",
+              "result": "Con tự tin hơn khi bước vào giai đoạn mới.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải tự lo, đó là trưởng thành",
+              "result": "Con có thể lo lắng và thiếu chuẩn bị.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Lo hết mọi thứ hộ con để con khỏi vất vả",
+              "result": "Con được chăm nhưng thiếu tự lập.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age18-th2",
+          "title": "Con chọn ở ký túc hay nhà",
+          "situation": "Bé muốn trải nghiệm ký túc, bố mẹ lo an toàn và chi phí.",
+          "choices": [
+            {
+              "text": "Cùng phân tích ưu nhược và điều kiện tài chính",
+              "result": "Con quyết định có thông tin đầy đủ.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt con ở nhà để tiết kiệm và giám sát",
+              "result": "Con tuân theo nhưng có thể tiếc nuối.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Chi trả ký túc dù chưa bàn kỹ ngân sách",
+              "result": "Con vui nhưng áp lực tài chính gia đình.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age18-th3",
+          "title": "Con vay tiền mua đồ",
+          "situation": "Bé mua trả góp điện thoại đắt tiền và nợ tăng.",
+          "choices": [
+            {
+              "text": "Cùng con rà soát nợ và lập kế hoạch trả, học tài chính cá nhân",
+              "result": "Con học trách nhiệm tài chính.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Trả nợ hộ và cấm con vay nữa",
+              "result": "Con hết nợ nhưng chưa học quản lý.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bỏ qua vì số tiền không lớn",
+              "result": "Con tiếp tục chi tiêu thiếu kiểm soát.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age18-th4",
+          "title": "Con xa cách sau tranh cãi",
+          "situation": "Bé ít gọi về, trả lời ngắn sau mâu thuẫn lớn.",
+          "choices": [
+            {
+              "text": "Chủ động liên lạc nhẹ nhàng, không ép và thể hiện sẵn sàng lắng nghe",
+              "result": "Con có thể dần mở lại.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Trách con bội bạch và thiếu hiếu thảo",
+              "result": "Con xa cách hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Chờ con chủ động liên lạc",
+              "result": "Con cảm thấy bị bỏ rơi hoặc im lặng kéo dài.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age18-th5",
+          "title": "Con thử việc làm không ổn định",
+          "situation": "Bé nhảy việc nhiều lần và chưa rõ hướng nghề.",
+          "choices": [
+            {
+              "text": "Khuyến khích con phản chiếu kỹ năng học được từ mỗi việc",
+              "result": "Con có định hướng dần từ trải nghiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Ép con giữ một việc dù không phù hợp",
+              "result": "Con ở lại nhưng bất mãn và nản.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Tài trợ hoàn toàn để con khỏi phải làm",
+              "result": "Con thoải mái nhưng thiếu trải nghiệm.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age18-th6",
+          "title": "Con uống say về nhà",
+          "situation": "Bé về muộn trong tình trạng say xỉn lần đầu.",
+          "choices": [
+            {
+              "text": "Đảm bảo an toàn trước, sau đó nói về rủi ro và thỏa thuận hành vi",
+              "result": "Con hiểu hậu quả và trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Mắng nặng ngay khi con về",
+              "result": "Con phòng thủ hoặc giấu lần sau.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho qua vì chỉ một lần",
+              "result": "Con đánh giá thấp rủi ro.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age18-th7",
+          "title": "Con bị phân biệt ở môi trường mới",
+          "situation": "Bé kể bị đối xử khác biệt ở trường hoặc chỗ làm.",
+          "choices": [
+            {
+              "text": "Lắng nghe, ghi nhận và hướng dẫn kêu gọi hỗ trợ phù hợp",
+              "result": "Con cảm thấy được đứng bên cạnh.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bảo con tự xử, đừng nhạy cảm",
+              "result": "Con chịu đựng một mình.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Khuyên con tránh né vấn đề",
+              "result": "Con an toàn tạm thời nhưng vấn đề chưa giải quyết.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age18-th8",
+          "title": "Con muốn sống thử với người yêu",
+          "situation": "Bé đề nghị dọn đi ở cùng người yêu.",
+          "choices": [
+            {
+              "text": "Thảo luận cam kết, tài chính và kế hoạch dài hạn",
+              "result": "Con quyết định có cân nhắc.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm tuyệt đối vì chưa cưới",
+              "result": "Con có thể làm lén hoặc xa cách gia đình.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Tài trợ chi phí để con đỡ khó",
+              "result": "Con được hỗ trợ nhưng thiếu tự lập.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age18-th9",
+          "title": "Con hoài nghi con đường đã chọn",
+          "situation": "Bé muốn đổi ngành sau năm nhất đại học.",
+          "choices": [
+            {
+              "text": "Cùng phân tích nguyên nhân và phương án chuyển đổi",
+              "result": "Con có quyết định rõ ràng hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải học cho xong, không được đổi",
+              "result": "Con ở lại nhưng mất động lực.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đồng ý đổi ngay mà không cần kế hoạch",
+              "result": "Con đổi nhưng có thể lặp bối rối.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age18-th10",
+          "title": "Con ít chia sẻ cuộc sống",
+          "situation": "Bé không kể về bạn bè, tình cảm hay khó khăn với bố mẹ.",
+          "choices": [
+            {
+              "text": "Tạo không gian an toàn, hỏi cụ thể và tôn trọng khi con chưa sẵn sàng",
+              "result": "Con dần tin tưởng chia sẻ hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Ép con kể vì bố mẹ có quyền biết",
+              "result": "Con giấu kín hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Không hỏi để con tự xử",
+              "result": "Con tự lập nhưng thiếu hỗ trợ khi cần.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 19,
+      "scenarios": [
+        {
+          "id": "age19-th1",
+          "title": "Con áp lực tìm việc sớm",
+          "situation": "Bé 19 tuổi lo chưa có việc làm trong khi bạn đã có.",
+          "choices": [
+            {
+              "text": "Khuyến khích con tập trung kỹ năng và mạng lưới, không so sánh",
+              "result": "Con giảm lo âu và có hướng hành động.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nhắc con thua kém bạn và phải cố hơn",
+              "result": "Con áp lực tăng và tự ti.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "An ủi rằng còn sớm, khỏi lo",
+              "result": "Con nhẹ tạm thời nhưng thiếu kế hoạch.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age19-th2",
+          "title": "Con muốn khởi nghiệp",
+          "situation": "Bé đề xuất bỏ học để làm startup.",
+          "choices": [
+            {
+              "text": "Cùng đánh giá kế hoạch kinh doanh, rủi ro và phương án dự phòng",
+              "result": "Con quyết định có cơ sở.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Từ chối vì startup rủi ro, phải học xong đã",
+              "result": "Con có thể bỏ ý định hoặc làm lén.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đầu tư ngay vì tin tưởng con",
+              "result": "Con có vốn nhưng thiếu đánh giá rủi ro.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age19-th3",
+          "title": "Con kiệt sức học tập",
+          "situation": "Bé ôm nhiều môn, làm thêm và ngủ ít.",
+          "choices": [
+            {
+              "text": "Giúp con ưu tiên, nghỉ ngơi và điều chỉnh lịch trình",
+              "result": "Con học cân bằng bền vững.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói tuổi trẻ phải chịu khó, đừng than vãn",
+              "result": "Con cố gắng nhưng nguy cơ sức khỏe.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Khuyên con bỏ bớt việc mà không hỗ trợ cụ thể",
+              "result": "Con biết cần giảm nhưng chưa biết cách.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age19-th4",
+          "title": "Con xa gia đình vì bận rộn",
+          "situation": "Bé ít gọi về, bỏ lỡ họp mặt gia đình.",
+          "choices": [
+            {
+              "text": "Chủ động liên lạc nhẹ nhàng và thỏa thuận thời gian kết nối cố định",
+              "result": "Con duy trì quan hệ có ý thức.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Trách con vô tâm và ích kỷ",
+              "result": "Con cảm thấy tội lỗi hoặc xa cách hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Không liên lạc để con tự do",
+              "result": "Con tự lập nhưng gắn kết gia đình giảm.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age19-th5",
+          "title": "Con vướng nợ xấu",
+          "situation": "Bé vay app không lãi suất rõ ràng và nợ chồng.",
+          "choices": [
+            {
+              "text": "Cùng con thẳng thắn đối mặt, lập kế hoạch trả và học tài chính",
+              "result": "Con học từ khủng hoảng.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Trả hộ và cấm con vay mà không giải thích",
+              "result": "Con hết nợ nhưng dễ tái phạm.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bỏ qua vì sợ con xấu hổ",
+              "result": "Con nợ có thể trầm trọng hơn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age19-th6",
+          "title": "Con bất đồng về hôn nhân sớm",
+          "situation": "Bé muốn kết hôn sớm, bố mẹ lo con chưa sẵn sàng.",
+          "choices": [
+            {
+              "text": "Thảo luận kỳ vọng, tài chính và trưởng thành cảm xúc",
+              "result": "Con quyết định có cân nhắc.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Phản đối dứt khoát và cấm con tiếp tục quan hệ",
+              "result": "Con phòng thủ hoặc xa gia đình.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đồng ý vì không muốn cãi",
+              "result": "Con tiến tới hôn nhân thiếu chuẩn bị.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age19-th7",
+          "title": "Con thất vọng vì thực tập",
+          "situation": "Bé thực tập không như mong đợi và muốn bỏ.",
+          "choices": [
+            {
+              "text": "Giúp con rút kinh nghiệm và điều chỉnh kỳ vọng, hướng nghề",
+              "result": "Con học từ trải nghiệm thực tế.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con yếu đuối, phải chịu đựng",
+              "result": "Con nản và tự ti năng lực.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Xin người quen xếp chỗ khác ngay",
+              "result": "Con được cứu nhưng thiếu kỹ năng thích nghi.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age19-th8",
+          "title": "Con nghi ngờ năng lực (imposter syndrome)",
+          "situation": "Bé lo không đủ giỏi dù điểm tốt.",
+          "choices": [
+            {
+              "text": "Ghi nhận nỗ lực và giúp con nhìn bằng chứng thành tích khách quan",
+              "result": "Con giảm tự nghi ngờ.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con đang ảo tưởng, điểm tốt là đủ chứng minh",
+              "result": "Con cảm thấy không được hiểu.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Khuyên con đừng nghĩ nhiều",
+              "result": "Con tạm yên nhưng lo âu quay lại.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age19-th9",
+          "title": "Con muốn đi làm từ thiện xa nhà",
+          "situation": "Bé đăng ký chương trình tình nguyện ở tỉnh xa.",
+          "choices": [
+            {
+              "text": "Cùng đánh giá an toàn, kỹ năng và kế hoạch liên lạc",
+              "result": "Con tham gia có chuẩn bị.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm vì nguy hiểm và xa gia đình",
+              "result": "Con bỏ cơ hội hoặc làm lén.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đồng ý ngay không cần kế hoạch",
+              "result": "Con đi nhưng thiếu chuẩn bị an toàn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age19-th10",
+          "title": "Con hỏi về ranh giới độc lập",
+          "situation": "Bé muốn quyết định hoàn toàn cuộc sống mà không báo cáo bố mẹ.",
+          "choices": [
+            {
+              "text": "Thỏa thuận mức độ độc lập phù hợp và giữ kênh hỗ trợ khi cần",
+              "result": "Con trưởng thành có trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Khẳng định bố mẹ vẫn kiểm soát vì con sống dưới mái nhà",
+              "result": "Con phản kháng hoặc giấu quyết định.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Buông hoàn toàn để tránh xung đột",
+              "result": "Con tự do nhưng thiếu hỗ trợ khi khó khăn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "age": 20,
+      "scenarios": [
+        {
+          "id": "age20-th1",
+          "title": "Con lo chưa tìm được việc sau tốt nghiệp",
+          "situation": "Bé 20 tuổi nộp nhiều hồ sơ nhưng chưa có kết quả và so sánh với bạn bè.",
+          "choices": [
+            {
+              "text": "Lắng nghe áp lực của con và cùng rà soát CV, kỹ năng, chiến lược ứng tuyển",
+              "result": "Con có hướng hành động cụ thể và bớt tự trách.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nhắc con phải cố gắng hơn vì tuổi trẻ không được nản",
+              "result": "Con áp lực tăng và dễ tự ti hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "An ủi rằng thị trường khó, cứ chờ thêm",
+              "result": "Con tạm yên nhưng thiếu kế hoạch cải thiện.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age20-th2",
+          "title": "Con muốn sống riêng hoàn toàn",
+          "situation": "Bé đề nghị chuyển ra ở riêng và tự chi trả, bố mẹ lo con chưa đủ kinh nghiệm.",
+          "choices": [
+            {
+              "text": "Thảo luận ngân sách, kỹ năng sinh hoạt và kế hoạch dự phòng",
+              "result": "Con chuẩn bị độc lập có trách nhiệm.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm chuyển đi vì con chưa trưởng thành",
+              "result": "Con phản kháng hoặc ra đi mà không báo.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Tài trợ hoàn toàn để con khỏi vất vả",
+              "result": "Con được hỗ trợ nhưng thiếu tự lập thực sự.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age20-th3",
+          "title": "Con kiệt sức ở công việc đầu tiên",
+          "situation": "Bé làm việc đến khuya, than mệt và muốn nghỉ việc sau vài tháng.",
+          "choices": [
+            {
+              "text": "Giúp con phân tích nguyên nhân và cân bằng sức khỏe, ranh giới công việc",
+              "result": "Con học quản lý áp lực nghề nghiệp.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con phải chịu khó, ai cũng qua giai đoạn này",
+              "result": "Con cố gắng nhưng nguy cơ burnout sâu hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Khuyên con nghỉ ngay để khỏi stress",
+              "result": "Con nhẹ nhõm tạm thời nhưng chưa giải quyết gốc rắc.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age20-th4",
+          "title": "Con bất đồng về kết hôn sớm",
+          "situation": "Bé muốn kết hôn trong năm nay, bố mẹ lo con chưa ổn định tài chính và cảm xúc.",
+          "choices": [
+            {
+              "text": "Thảo luận kỳ vọng, kế hoạch tài chính và trưởng thành trong quan hệ",
+              "result": "Con quyết định có cơ sở hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Phản đối dứt khoát và cấm con tiếp tục quan hệ",
+              "result": "Con xa cách gia đình hoặc làm ngược lời.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đồng ý vì không muốn tranh cãi",
+              "result": "Con tiến tới hôn nhân thiếu chuẩn bị.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age20-th5",
+          "title": "Con xa cách bạn thân",
+          "situation": "Bé buồn vì bạn thân bận việc, ít liên lạc và cảm thấy bị lãng quên.",
+          "choices": [
+            {
+              "text": "Thừa nhận mất mát và khuyến khích con chủ động kết nối lại hoặc mở rộng quan hệ",
+              "result": "Con học thích nghi thay đổi tình bạn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con đừng yếu đuối, tập trung việc của mình",
+              "result": "Con nén buồn và cô đơn hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Khuyên con cắt liên lạc vì bạn không xứng đáng",
+              "result": "Con tránh đau nhưng có thể hối tiếc.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age20-th6",
+          "title": "Con vướng nợ tiêu dùng",
+          "situation": "Bé dùng thẻ tín dụng trả góp nhiều và nợ chồng, giấu bố mẹ.",
+          "choices": [
+            {
+              "text": "Giữ bình tĩnh, cùng con đối mặt nợ và lập kế hoạch trả có kỷ luật",
+              "result": "Con học trách nhiệm tài chính từ khủng hoảng.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Trả hộ và mắng con thiếu kỷ luật",
+              "result": "Con hết nợ nhưng chưa học quản lý chi tiêu.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Bỏ qua vì sợ con xấu hổ",
+              "result": "Con nợ có thể trầm trọng hơn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age20-th7",
+          "title": "Con muốn đổi ngành học",
+          "situation": "Bé đang học năm hai đại học và muốn chuyển sang ngành khác hoàn toàn.",
+          "choices": [
+            {
+              "text": "Cùng phân tích động lực, chi phí và lộ trình chuyển đổi",
+              "result": "Con quyết định rõ ràng hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt con học cho xong, không được đổi",
+              "result": "Con ở lại nhưng mất động lực và nản.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đồng ý đổi ngay mà chưa cần kế hoạch cụ thể",
+              "result": "Con đổi nhưng dễ lặp lại bối rối.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age20-th8",
+          "title": "Con từ chối về quê dịp lễ",
+          "situation": "Bé muốn ở lại thành phố làm thêm thay vì về quê với gia đình.",
+          "choices": [
+            {
+              "text": "Thảo luận ý nghĩa gặp gỡ và tìm thời gian ngắn con có thể tham gia",
+              "result": "Con học cân bằng gia đình và công việc.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Bắt buộc về quê, không thương lượng",
+              "result": "Con về nhưng bực bội và xa cách.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Cho con ở lại hoàn toàn để khỏi tranh cãi",
+              "result": "Con làm thêm nhưng thiếu kết nối họ hàng.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age20-th9",
+          "title": "Con có dấu hiệu trầm cảm",
+          "situation": "Bé kém ăn, mất ngủ và nói cảm thấy vô nghĩa nhưng không muốn đi khám.",
+          "choices": [
+            {
+              "text": "Thể hiện quan tâm nghiêm túc và đề nghị tìm hỗ trợ chuyên môn cùng con",
+              "result": "Con cảm thấy được cứu và an toàn hơn.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Nói con đang yếu đuối, phải tự vượt qua",
+              "result": "Con cô lập và giấu cảm xúc hơn.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Chờ con tự qua, không nhắc nhiều",
+              "result": "Con tiếp tục chịu đựng một mình.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        },
+        {
+          "id": "age20-th10",
+          "title": "Con muốn đi làm từ thiện ở nước ngoài",
+          "situation": "Bé đăng ký chương trình tình nguyện ở nước khác, bố mẹ lo an toàn và chi phí.",
+          "choices": [
+            {
+              "text": "Cùng đánh giá tổ chức, an toàn, tài chính và kế hoạch liên lạc",
+              "result": "Con tham gia có chuẩn bị.",
+              "emotionDelta": 3,
+              "logicDelta": -1
+            },
+            {
+              "text": "Cấm vì quá nguy hiểm và xa gia đình",
+              "result": "Con bỏ cơ hội hoặc làm lén.",
+              "emotionDelta": -2,
+              "logicDelta": 2
+            },
+            {
+              "text": "Đồng ý ngay và chi trả toàn bộ không cần kế hoạch",
+              "result": "Con đi nhưng thiếu chuẩn bị an toàn.",
+              "emotionDelta": 2,
+              "logicDelta": -2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

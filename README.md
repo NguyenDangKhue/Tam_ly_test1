@@ -53,3 +53,15 @@ npm run build:pages -- Tam_ly_test1
 3. Push code → tab **Actions** đợi ✓ xanh
 
 Không cần up `docs/` hay `dist/` khi dùng Actions.
+
+## Dữ liệu tình huống (JSON)
+
+Dữ liệu nhập qua **Admin → Import JSON** chỉ lưu trong **localStorage trình duyệt** — không tự lên GitHub.
+
+Để mọi người vào web đều thấy dữ liệu của bạn:
+
+1. Đặt file JSON vào `public/data/dong-hanh-cung-tre.json`
+2. Build lại: `npm run build:pages -- Tam_ly_test1`
+3. Up folder `docs/` (hoặc push code) lên GitHub
+
+Lần đầu vào web (chưa có localStorage), app tự tải file JSON trong `public/data/`.
