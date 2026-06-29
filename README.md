@@ -27,3 +27,19 @@ npm run dev
 
 - Soạn **10 tình huống** cho mỗi tuổi (5–20)
 - Mỗi lựa chọn: ± điểm Tình cảm & Lý trí
+
+## Deploy GitHub Pages
+
+1. Push toàn bộ code lên GitHub (không cần `node_modules`, không cần `dist`)
+2. **Settings → Pages → Source:** chọn **GitHub Actions**
+3. Mỗi lần push nhánh `main`, workflow tự build và deploy
+
+Build thủ công (nếu cần):
+
+```bash
+# Đổi Tam_ly_test1 thành đúng tên repo của bạn
+set VITE_BASE_PATH=/Tam_ly_test1/
+npm run build
+```
+
+Sau build, mở `dist/index.html` — đường dẫn JS phải bắt đầu bằng `/Tam_ly_test1/assets/`.

@@ -7,10 +7,17 @@ import { PlayPage } from './pages/PlayPage'
 import { AdminLoginPage, AdminDashboardPage } from './pages/AdminPage'
 import './index.css'
 
+// GitHub Pages: chuyển ?/play thành /play sau khi 404.html redirect
+if (window.location.search.startsWith('?/')) {
+  const path =
+    window.location.search.slice(2).replace(/~and~/g, '&') + window.location.hash
+  window.history.replaceState(null, '', `${import.meta.env.BASE_URL}${path}`)
+}
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <DataProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/play" element={<PlayPage />} />
