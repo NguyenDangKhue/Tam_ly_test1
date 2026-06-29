@@ -30,16 +30,26 @@ npm run dev
 
 ## Deploy GitHub Pages
 
-1. Push toàn bộ code lên GitHub (không cần `node_modules`, không cần `dist`)
-2. **Settings → Pages → Source:** chọn **GitHub Actions**
-3. Mỗi lần push nhánh `main`, workflow tự build và deploy
+### Vì sao màn hình trắng?
 
-Build thủ công (nếu cần):
+GitHub Pages **không chạy** file `.tsx` trực tiếp. Phải deploy **bản build** (folder `docs/` hoặc `dist/`), không phải `index.html` gốc có dòng `/src/main.tsx`.
+
+### Cách 1 — Up thủ công (dễ nhất)
 
 ```bash
-# Đổi Tam_ly_test1 thành đúng tên repo của bạn
-set VITE_BASE_PATH=/Tam_ly_test1/
-npm run build
+# Đổi Tam_ly_test1 thành đúng tên repo GitHub của bạn
+npm run build:pages -- Tam_ly_test1
 ```
 
-Sau build, mở `dist/index.html` — đường dẫn JS phải bắt đầu bằng `/Tam_ly_test1/assets/`.
+1. Up folder **`docs/`** lên repo (gồm `index.html`, `assets/`, `404.html`, `.nojekyll`)
+2. **Settings → Pages → Source:** Deploy from a branch
+3. **Branch:** `main` — **Folder:** `/docs` (không chọn `/root`!)
+4. Đợi 1–2 phút, mở `https://TEN-GITHUB.github.io/TEN-REPO/`
+
+### Cách 2 — GitHub Actions (tự động)
+
+1. Up cả folder **`.github/workflows/`** lên repo
+2. **Settings → Pages → Source:** **GitHub Actions**
+3. Push code → tab **Actions** đợi ✓ xanh
+
+Không cần up `docs/` hay `dist/` khi dùng Actions.
